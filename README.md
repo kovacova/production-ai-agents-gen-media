@@ -12,7 +12,7 @@ My homework and capstone for the DataTalksClub course [Production AI Agents for 
 |---|---|---|---|
 | [Homework 1](homework/homework-1/) | GPU media worker | Pip in 10 moods, from Sana 1600M on a Nebius serverless L40S endpoint | 4.03 s median per image, about $0.001 per image at 1,000 images |
 | [Homework 2](homework/homework-2/) | Media agent | An agent that starts its own GPUs to make a birthday card, and a judge agent that reviews keyframes before any video is made | 15 of 15 judge verdicts match the reference |
-| [Homework 3](homework/homework-3/) | Factory scale | 200 personalized Christmas cards on Nebius Spot H100 Jobs with FLUX.2 klein and a Pip reference image, a planned interruption and resume, two judges and an error analysis | 200 of 200 done in 45 min for $2.77, with 0 pictures redrawn after the resume |
+| [Homework 3](homework/homework-3/) | Factory scale | 200 personalized Christmas cards on Nebius Spot H100 Jobs with FLUX.2 klein and a Pip reference image, a planned interruption and resume, two judges and an error analysis | 200 of 200 done in 45 min for $2.77, with 0 pictures redrawn after the resume. The whole homework, previews included: about $7.54 billed |
 
 ### Homework 1: GPU Media Worker
 

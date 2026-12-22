@@ -20,6 +20,23 @@
 | Q3. Estimated cost, including recovery and reviews | **$2.77** (GPU $2.7556 for 1.28 GPU hours + judge $0.0166) |
 | Q4. Saved pictures the replacement drew again | **0** |
 
+### What Homework 3 cost in total
+
+Q3 covers only the final run, as the homework asks. This is everything, previews and style tests included.
+
+| Part | Cost | Source |
+|---|---|---|
+| Final run, H100 Spot | ≈ $1.82 billed ($2.76 estimated, 1.28 GPU hours) | Nebius usage, and [details.json](runs/hw3-pip/details.json) |
+| Final run, class judge | $0.017 (200 reviews) | Token counts in details.json |
+| All preview and style rounds, H100 Spot | ≈ $5.48 billed (about 15 test Jobs) | Nebius usage before the final run |
+| All judges and evals on Token Factory | ≈ $0.21: 1,536 calls, 1.59 M tokens in, 0.17 M out | Cached results, at Gemma 3 27B's list price ($0.10 / $0.30 per M) |
+| Object storage | $0.03 | Nebius usage |
+| **Total** | **≈ $7.54** | |
+
+The Token Factory row counts 336 class-judge reviews across all rounds, 785 strict-eval scores (rubrics v1 to v6) and 200 focused Pip checks. It's a floor: a few calls that failed and were retried aren't cached.
+
+**Estimate vs. invoice:** the run script counts each Job from creation to its last picture, at the Spot price at launch. Nebius billed less for the final run ($1.82 against $2.76), likely because queueing and startup time before the GPU starts aren't billed. Q3 stays at the submitted $2.77.
+
 **Outcome:** all groups finished within the limits. 200 of 200 orders have a complete PNG, and the homework judge (`review_picture` with my brief) passed 170 of 200.
 
 **Proof of resume:** group `g01` was cancelled after 5 pictures. k01 to k05 were saved, with their SHA-256 fingerprints. The replacement Job got only k06 to k25, and its illustration timings show it drew exactly those 20. None of the 5 were redrawn, and their fingerprints were unchanged after recovery ([before-resume.json](runs/hw3-pip/before-resume.json), [details.json](runs/hw3-pip/details.json)).
