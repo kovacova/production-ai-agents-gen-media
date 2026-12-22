@@ -1,0 +1,27 @@
+[
+ {
+  "id": "k27",
+  "verdict": "RETRY",
+  "problems": "There is a signature/logo in the bottom right corner of the image.; The child is wearing bunny ears, but Pip is described as a 'ghost-bunny' - the child shouldn't also have bunny features."
+ },
+ {
+  "id": "k31",
+  "verdict": "RETRY",
+  "problems": "The prompt specifies a 1-year-old *child* using the easel, but the illustration shows no child, only the easel and Pip the ghost-bunny."
+ },
+ {
+  "id": "k35",
+  "verdict": "RETRY",
+  "problems": "The child is not shown *using* patterns, they are wearing clothing *with* a pattern. The prompt specifically asks for the child to be using the patterns.; There is a signature visible in the bottom right corner."
+ },
+ {
+  "id": "k36",
+  "verdict": "RETRY",
+  "problems": "The filament is not clearly visible. It's a thin strand, but it's hard to distinguish what it is and if it's being 'used' by the child.; There is a signature in the bottom right corner of the image."
+ },
+ {
+  "id": "k40",
+  "verdict": "RETRY",
+  "problems": "The child appears to be much younger than 17 years old. The prompt specifically requests a 17-year-old teenager.; The ghost-bunny, Pip, does not match the description. It lacks the translucent, wavy ghost tail with a scalloped hem and doesn't appear to be glowing. The ears are not pale cream inside.; There is a logo in the bottom right corner of the image."
+ }
+]

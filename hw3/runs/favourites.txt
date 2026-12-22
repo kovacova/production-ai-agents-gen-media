@@ -1,0 +1,43 @@
+watercolor vignette | Victor, age 1, easel | Christmas forest cards: fade to white and double exposure | runs/flux-xmas-1/w01-k31-watercolor-vignette.png
+layered silhouette fade | Victor, age 1, easel | Christmas forest cards: fade to white and double exposure | runs/flux-xmas-1/w03-k31-layered-silhouette-fade.png
+layered silhouette fade | Yuki, age 4, filament | Christmas forest cards: fade to white and double exposure | runs/flux-xmas-1/w03-k36-layered-silhouette-fade.png
+snowy vignette | Victor, age 1, easel | Christmas forest cards: fade to white and double exposure | runs/flux-xmas-1/w04-k31-snowy-vignette.png
+snowy vignette | Yuki, age 4, filament | Christmas forest cards: fade to white and double exposure | runs/flux-xmas-1/w04-k36-snowy-vignette.png
+snowy vignette | Peter, age 17, building blocks | Christmas forest cards: fade to white and double exposure | runs/flux-xmas-1/w04-k40-snowy-vignette.png
+paper collage | Ian, age 5, patterns | Pointy nose: collage, cozy digital and block worlds | runs/flux-nose-1/s04-k35-paper-collage.png
+paper collage | Yuki, age 4, filament | Pointy nose: collage, cozy digital and block worlds | runs/flux-nose-1/s04-k36-paper-collage.png
+cozy digital | Victor, age 1, easel | Pointy nose: collage, cozy digital and block worlds | runs/flux-nose-1/s07-k31-cozy-digital.png
+cicmany | Peter, age 17, building blocks | Pointy nose: Slavic styles | runs/flux-slavic-1/l07-k40-cicmany.png
+czech village cartoon | Kate, age 4, microphone | Pointy nose: Slavic styles | runs/flux-slavic-1/l08-k27-czech-village-cartoon.png
+vyshyvanka embroidery | Peter, age 17, building blocks | Pointy nose: Slavic styles | runs/flux-slavic-1/l10-k40-vyshyvanka-embroidery.png
+maritime naive folk | Kate, age 4, microphone | Pointy nose: Canadian styles | runs/flux-canada-1/c02-k27-maritime-naive-folk.png
+maritime naive folk | Peter, age 17, building blocks | Pointy nose: Canadian styles | runs/flux-canada-1/c02-k40-maritime-naive-folk.png
+northern cabin cozy | Kate, age 4, microphone | Pointy nose: Canadian styles | runs/flux-canada-1/c07-k27-northern-cabin-cozy.png
+northern cabin cozy | Peter, age 17, building blocks | Pointy nose: Canadian styles | runs/flux-canada-1/c07-k40-northern-cabin-cozy.png
+watercolor ink | Kate, age 4, microphone | Pointy nose: 25 more styles | runs/flux-all-1/s01-k27-watercolor-ink.png
+watercolor ink | Peter, age 17, building blocks | Pointy nose: 25 more styles | runs/flux-all-1/s01-k40-watercolor-ink.png
+embroidery | Kate, age 4, microphone | Pointy nose: 25 more styles | runs/flux-all-1/s14-k27-embroidery.png
+low poly | Kate, age 4, microphone | Pointy nose: 25 more styles | runs/flux-all-1/s24-k27-low-poly.png
+low poly | Peter, age 17, building blocks | Pointy nose: 25 more styles | runs/flux-all-1/s24-k40-low-poly.png
+watercolor vignette | Kate, age 4, microphone | First card try: misty forest | runs/flux-vignette-1/w01-k27-watercolor-vignette.png
+watercolor vignette | Victor, age 1, easel | First card try: misty forest | runs/flux-vignette-1/w01-k31-watercolor-vignette.png
+watercolor vignette | Yuki, age 4, filament | First card try: misty forest | runs/flux-vignette-1/w01-k36-watercolor-vignette.png
+watercolor vignette | Peter, age 17, building blocks | First card try: misty forest | runs/flux-vignette-1/w01-k40-watercolor-vignette.png
+snowy vignette | Kate, age 4, microphone | First card try: misty forest | runs/flux-vignette-1/w04-k27-snowy-vignette.png
+snowy vignette | Victor, age 1, easel | First card try: misty forest | runs/flux-vignette-1/w04-k31-snowy-vignette.png
+snowy vignette | Yuki, age 4, filament | First card try: misty forest | runs/flux-vignette-1/w04-k36-snowy-vignette.png
+snowy vignette | Peter, age 17, building blocks | First card try: misty forest | runs/flux-vignette-1/w04-k40-snowy-vignette.png
+lettering | Kate, age 4, microphone | Merry Christmas spelling test (just for fun) | runs/text-test/t01-k27.png
+lettering | Peter, age 17, building blocks | Merry Christmas spelling test (just for fun) | runs/text-test/t02-k40.png
+midcentury gouache | Kate, age 4, microphone | FLUX bake-off, round nose | runs/flux-styles-1/s02-k27-midcentury-gouache.png
+paper collage | Kate, age 4, microphone | FLUX bake-off, round nose | runs/flux-styles-1/s04-k27-paper-collage.png
+sumi ink | Kate, age 4, microphone | FLUX bake-off, round nose | runs/flux-styles-1/s16-k27-sumi-ink.png
+cozy digital | Kate, age 4, microphone | First FLUX test, round nose | runs/hw3-flux-1/k27.png
+cozy digital | Victor, age 1, easel | First FLUX test, round nose | runs/hw3-flux-1/k31.png
+cozy digital | Ian, age 5, patterns | First FLUX test, round nose | runs/hw3-flux-1/k35.png
+cozy digital | Yuki, age 4, filament | First FLUX test, round nose | runs/hw3-flux-1/k36.png
+cozy digital | Peter, age 17, building blocks | First FLUX test, round nose | runs/hw3-flux-1/k40.png
+paper collage | Kate, age 4, microphone | 12 styles on Sana | runs/styles-1/s04-k27-paper-collage.png
+paper collage | Peter, age 17, building blocks | 12 styles on Sana | runs/styles-1/s04-k40-paper-collage.png
+cozy digital | Kate, age 4, microphone | 12 styles on Sana | runs/styles-1/s07-k27-cozy-digital.png
+storybook | Kate, age 4, microphone | Round 2 on Sana: slender bunny | runs/hw3-preview-2/k27.png

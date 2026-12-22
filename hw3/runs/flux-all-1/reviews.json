@@ -1,0 +1,252 @@
+[
+ {
+  "id": "s01-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s01-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s02-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s02-k40",
+  "verdict": "RETRY",
+  "problems": "The character is described as a 17-year-old teenager, but appears to be a young child in the illustration.; The character's afro is described as short and curly, but appears longer and more voluminous in the illustration.; Pip is described as a ghost, but doesn't appear translucent or ghostly in the illustration.; The building blocks are not 'large and clearly visible' as requested, they are relatively small and blend into the tower."
+ },
+ {
+  "id": "s03-k27",
+  "verdict": "RETRY",
+  "problems": "The child has brown hair instead of short messy hair and fair skin.; The ghost bunny (Pip) does not appear to be translucent or ghostly, and is not in a three-quarter side profile as requested.; The microphone is present, but not 'large and clearly visible' - it's quite small in relation to the child.; The child is wearing green pajamas, but they are a solid color and lack the 'mint green' tone specified."
+ },
+ {
+  "id": "s03-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s05-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s05-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s06-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s06-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s08-k27",
+  "verdict": "RETRY",
+  "problems": "The ghost bunny, Pip, does not match the description. It has legs and a visible body shape, and is not a 'ghost' bunny. It's more of a regular bunny. The bunny is also shown in full profile, not three-quarter side profile as requested.; The color palette does not match the requested teal, lavender and cream. It's more green, purple and white.; The illustration does not appear to be a linocut print, lacking the bold carved lines and visible ink texture."
+ },
+ {
+  "id": "s08-k40",
+  "verdict": "RETRY",
+  "problems": "The character is described as a 17-year-old teenager, but appears much younger in the illustration.; Pip is not in three-quarter side profile as requested.; The illustration does not have visible ink texture or bold carved lines, and doesn't appear to be a linocut print.; The color scheme does not match the requested teal, lavender and cream."
+ },
+ {
+  "id": "s09-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s09-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s10-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s10-k40",
+  "verdict": "RETRY",
+  "problems": "The character appears to be a child, but the prompt specifies a 'tall 17-year-old teenager who looks almost grown-up'. The character in the image looks much younger than 17.; The building blocks are visible, but not 'large and clearly visible' as requested. They are small relative to the character.; The prompt requests a 'forest clearing at twilight', but the image appears to be a dense forest with limited clearing visible, and the lighting doesn't strongly suggest twilight."
+ },
+ {
+  "id": "s11-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s11-k40",
+  "verdict": "RETRY",
+  "problems": "The character appears to be a child, not a 17-year-old teenager. The prompt specifically requests a 'tall 17-year-old teenager who looks almost grown-up'.; The building blocks are present, but not 'large and clearly visible' as requested. They are relatively small in the scene.; The ghost bunny does not match the description of 'seen in three-quarter side profile, exactly like the reference image' - there was no reference image provided, but the bunny is facing forward.; The illustration style doesn't fully match the 'soft chalk pastel' description. It appears more digitally painted with defined lines and shading."
+ },
+ {
+  "id": "s12-k27",
+  "verdict": "RETRY",
+  "problems": "The child has brown hair instead of short messy hair and fair skin.; The child is wearing green pajamas, but the prompt specifies mint green.; Pip does not match the description of a ghost bunny with no arms or legs. It has legs and a more traditional bunny shape.; The prompt requests a three-quarter side profile for Pip, but it's more of a side view.; The waxy crayon texture and wobbly outlines are not prominent enough."
+ },
+ {
+  "id": "s12-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s13-k27",
+  "verdict": "RETRY",
+  "problems": "Pip is not a ghost bunny - it's a regular bunny.; Pip is not in a three-quarter side profile.; The background is not stained glass, it's more of a cartoon forest."
+ },
+ {
+  "id": "s13-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s14-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s14-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s15-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s15-k40",
+  "verdict": "RETRY",
+  "problems": "The character is described as 17 years old, but appears much younger in the illustration.; Pip's design doesn't fully match the description - it lacks a pointed snout with a pink tip and isn't in a three-quarter side profile."
+ },
+ {
+  "id": "s16-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s16-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s17-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s17-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s18-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s18-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s19-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s19-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s20-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s20-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s24-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s24-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s25-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s25-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s26-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s26-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s27-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s27-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s28-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s28-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s29-k27",
+  "verdict": "RETRY",
+  "problems": "The bunny does not match the description of a 'ghost bunny' - it is a solid white bunny, not translucent. It also doesn't have the specified 'long ears, and a small pointed snout ending in a tiny pink tip'. The bunny is also shown full front, not three-quarter side profile as requested."
+ },
+ {
+  "id": "s29-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s30-k27",
+  "verdict": "RETRY",
+  "problems": "The art style is not 16-bit retro pixel art, it's more detailed and painterly.; The child's hair is not short and messy as described.; Pip is not a ghost bunny, it's a solid white bunny.; Pip is not in a three-quarter side profile.; The image does not have a limited palette, it has a wide range of colors.; The image is not crisp pixels."
+ },
+ {
+  "id": "s30-k40",
+  "verdict": "RETRY",
+  "problems": "The illustration does not appear to be in a 16-bit retro video game pixel art style. It looks more like a modern digital painting with pixel-like textures.; The teenager is described as 17 years old, but appears much younger in the illustration.; The building blocks are visible, but not 'large and clearly visible' as requested. They are relatively small in the scene.; The ghost bunny, Pip, is not seen in a three-quarter side profile, it is facing forward.; The illustration does not have a limited color palette, it appears to have a wide range of colors."
+ }
+]

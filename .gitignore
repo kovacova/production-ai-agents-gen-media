@@ -1,0 +1,6 @@
+.env
+*.env
+.ipynb_checkpoints/
+.DS_Store
+__pycache__/
+hw3/run.log

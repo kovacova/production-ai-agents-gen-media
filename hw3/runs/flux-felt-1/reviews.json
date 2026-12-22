@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f01-k27",
+  "verdict": "RETRY",
+  "problems": "The child is a realistic baby, not a needle-felted wool figure as requested in the prompt. The prompt specifically asks for a 'tiny felted wool figure with visible fuzzy fibers, wool hair and a simple felt face'.; The child is not singing into the microphone, they are holding it up to their mouth.; Pip is not floating, it is standing on the snowy forest floor."
+ },
+ {
+  "id": "f01-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f01-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f01-k40",
+  "verdict": "RETRY",
+  "problems": "The child in the image appears to be much younger than the specified 17 years old. They look like a toddler, not a teenager.; The prompt specifies the child should be needle-felted wool, but the child in the image is a real person."
+ },
+ {
+  "id": "f02-k27",
+  "verdict": "RETRY",
+  "problems": "The child and bunny are not needle-felted wool figures as requested. They appear to be realistic babies and bunnies instead.; The child is not tiny, as requested."
+ },
+ {
+  "id": "f02-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f02-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f02-k40",
+  "verdict": "RETRY",
+  "problems": "The child in the image appears to be a toddler, not a \"tall 17-year-old teenager who looks almost grown-up\".; The child and Pip are not needle-felted wool figures with visible fuzzy fibers, wool hair and a simple felt face as described in the prompt.; The building blocks are not large and clearly visible, they are small and blend into the background."
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "f6x-k100",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f6x-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f6x-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f6x-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f6x-k38",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f6x-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f6x-k45",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f6x-k74",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f7x-k100",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f7x-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f7x-k31",
+  "verdict": "RETRY",
+  "problems": "The ghost's body does not have a wavy scalloped hem, and there is no empty air visible under it.; The ghost's snout is not pointed and doesn't have a tiny pink tip.; The child is not clearly *using* the easel - they are positioned *at* the easel, but not actively painting or drawing."
+ },
+ {
+  "id": "f7x-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f7x-k38",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f7x-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f7x-k45",
+  "verdict": "RETRY",
+  "problems": "The child is holding the tiara, not wearing it. The prompt specifically asks for the child *using* the tiara, implying wearing it.; The child appears much younger than 15 years old.; The ghost is a bunny, not a bedsheet ghost with a bunny head as described. It lacks the sheet-like body and wavy hem.; The tiara is small and not clearly visible as requested."
+ },
+ {
+  "id": "f7x-k74",
+  "verdict": "RETRY",
+  "problems": "The child in the image appears much younger than 12 years old. The prompt specifies a 12-year-old child.; The fairy wand is present, but it's small and not 'large and clearly visible' as requested.; The ghost's body doesn't have a wavy scalloped hem, and the air underneath isn't visible.; The child has short hair instead of long braids."
+ },
+ {
+  "id": "f8x-k100",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f8x-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f8x-k31",
+  "verdict": "RETRY",
+  "problems": "The ghost, Pip, is a bunny and not a bedsheet ghost as described in the prompt. The description specifies a sheet-like body with a wavy scalloped hem, which is not present in the image.; The ghost is not floating at shoulder height beside the child.; The sky is not teal and lavender as requested."
+ },
+ {
+  "id": "f8x-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f8x-k38",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f8x-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f8x-k45",
+  "verdict": "RETRY",
+  "problems": "The child in the image appears much younger than the specified age of 15. The prompt requests a 'tall 15-year-old teenager who looks almost grown-up'.; The tiara is small and not 'large and clearly visible' as requested.; The ghost's body doesn't have a wavy scalloped hem, and the air underneath isn't visible.; The child is holding the tiara, not 'happily playing with their new tiara' - the action is passive, not active."
+ },
+ {
+  "id": "f8x-k74",
+  "verdict": "PASS",
+  "problems": ""
+ }
+]

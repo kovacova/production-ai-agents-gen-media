@@ -1,0 +1,290 @@
+[
+  {
+    "id": "s01-k27",
+    "style": "watercolor-ink",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 576,
+    "tokens_out": 26
+  },
+  {
+    "id": "s01-k40",
+    "style": "watercolor-ink",
+    "age": "17",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 590,
+    "tokens_out": 16
+  },
+  {
+    "id": "s02-k27",
+    "style": "midcentury-gouache",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 588,
+    "tokens_out": 26
+  },
+  {
+    "id": "s02-k40",
+    "style": "midcentury-gouache",
+    "age": "17",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 602,
+    "tokens_out": 16
+  },
+  {
+    "id": "s03-k27",
+    "style": "colored-pencil",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 573,
+    "tokens_out": 26
+  },
+  {
+    "id": "s03-k40",
+    "style": "colored-pencil",
+    "age": "17",
+    "verdict": "RETRY",
+    "problems": "The character is described as 17 years old and 'almost grown-up', but appears much younger in the illustration.; Pip the ghost bunny has arms in the illustration, but the prompt specifies 'no arms and no legs'.; The building blocks are present, but are not 'large and clearly visible' as requested. They are small and somewhat blended into the scene.",
+    "tokens_in": 587,
+    "tokens_out": 159
+  },
+  {
+    "id": "s04-k27",
+    "style": "paper-collage",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 577,
+    "tokens_out": 26
+  },
+  {
+    "id": "s04-k40",
+    "style": "paper-collage",
+    "age": "17",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 591,
+    "tokens_out": 16
+  },
+  {
+    "id": "s05-k27",
+    "style": "painterly-anime",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 581,
+    "tokens_out": 26
+  },
+  {
+    "id": "s05-k40",
+    "style": "painterly-anime",
+    "age": "17",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 595,
+    "tokens_out": 26
+  },
+  {
+    "id": "s06-k27",
+    "style": "clay-3d",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 580,
+    "tokens_out": 16
+  },
+  {
+    "id": "s06-k40",
+    "style": "clay-3d",
+    "age": "17",
+    "verdict": "RETRY",
+    "problems": "The character appears to be a child, not a 17-year-old teenager as specified in the prompt.; The building blocks are present, but not 'large and clearly visible' as requested. They are relatively small in the scene.",
+    "tokens_in": 594,
+    "tokens_out": 123
+  },
+  {
+    "id": "s07-k27",
+    "style": "cozy-digital",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 578,
+    "tokens_out": 26
+  },
+  {
+    "id": "s07-k40",
+    "style": "cozy-digital",
+    "age": "17",
+    "verdict": "RETRY",
+    "problems": "The character is described as a 17-year-old teenager who *looks* almost grown-up, but appears much younger in the illustration.; The building blocks are present, but not 'large and clearly visible' as requested. They are small relative to the character and somewhat blended together.",
+    "tokens_in": 592,
+    "tokens_out": 133
+  },
+  {
+    "id": "s08-k27",
+    "style": "linocut",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 579,
+    "tokens_out": 26
+  },
+  {
+    "id": "s08-k40",
+    "style": "linocut",
+    "age": "17",
+    "verdict": "RETRY",
+    "problems": "The character is described as a 17-year-old teenager, but appears much younger in the illustration.; The building blocks are visible, but not 'large and clearly visible' as requested. They appear small relative to the character.; The color palette doesn't fully match the brief's request for teal, lavender, and cream. While those colors are present, they aren't dominant or used in a way that suggests a three-color print.; The illustration lacks the visible ink texture described in the prompt.",
+    "tokens_in": 593,
+    "tokens_out": 190
+  },
+  {
+    "id": "s09-k27",
+    "style": "needle-felt",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 575,
+    "tokens_out": 16
+  },
+  {
+    "id": "s09-k40",
+    "style": "needle-felt",
+    "age": "17",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 589,
+    "tokens_out": 16
+  },
+  {
+    "id": "s10-k27",
+    "style": "risograph",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 575,
+    "tokens_out": 16
+  },
+  {
+    "id": "s10-k40",
+    "style": "risograph",
+    "age": "17",
+    "verdict": "RETRY",
+    "problems": "The character is described as a 17-year-old teenager, but appears much younger in the illustration.; The color palette is not two-tone teal and pink riso inks, it's more varied.; The building blocks are not 'large and clearly visible' - they are small and somewhat blended into the background.; The character's afro is not short and curly as described.",
+    "tokens_in": 589,
+    "tokens_out": 177
+  },
+  {
+    "id": "s11-k27",
+    "style": "chalk-pastel",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 574,
+    "tokens_out": 26
+  },
+  {
+    "id": "s11-k40",
+    "style": "chalk-pastel",
+    "age": "17",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 588,
+    "tokens_out": 16
+  },
+  {
+    "id": "s12-k27",
+    "style": "crayon-naive",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 580,
+    "tokens_out": 52
+  },
+  {
+    "id": "s12-k40",
+    "style": "crayon-naive",
+    "age": "17",
+    "verdict": "RETRY",
+    "problems": "The scene depicts a smiling sun instead of a smiling moon.; The character is described as 17 years old, but appears much younger in the illustration.; Pip is a ghost bunny with no arms and legs, but the illustration shows a bunny with legs.",
+    "tokens_in": 594,
+    "tokens_out": 133
+  },
+  {
+    "id": "s13-k27",
+    "style": "stained-glass",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 566,
+    "tokens_out": 16
+  },
+  {
+    "id": "s13-k40",
+    "style": "stained-glass",
+    "age": "17",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 580,
+    "tokens_out": 26
+  },
+  {
+    "id": "s14-k27",
+    "style": "embroidery",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 566,
+    "tokens_out": 16
+  },
+  {
+    "id": "s14-k40",
+    "style": "embroidery",
+    "age": "17",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 580,
+    "tokens_out": 26
+  },
+  {
+    "id": "s15-k27",
+    "style": "vintage-60s",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 570,
+    "tokens_out": 26
+  },
+  {
+    "id": "s15-k40",
+    "style": "vintage-60s",
+    "age": "17",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 584,
+    "tokens_out": 26
+  },
+  {
+    "id": "s16-k27",
+    "style": "sumi-ink",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 567,
+    "tokens_out": 16
+  },
+  {
+    "id": "s16-k40",
+    "style": "sumi-ink",
+    "age": "17",
+    "verdict": "RETRY",
+    "problems": "Lettering/logos are present in the bottom left corner of the image.; The building blocks are present, but are not 'large and clearly visible' as requested. They are small and somewhat obscured by the child's hands.",
+    "tokens_in": 581,
+    "tokens_out": 111
+  }
+]

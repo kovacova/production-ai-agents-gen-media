@@ -1,0 +1,62 @@
+{
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "mode": "endpoint",
+  "gpu": "L40S",
+  "region": "eu-north1",
+  "pricing": "preemptible (spot)",
+  "price_per_hour": 0.81,
+  "startup_s": 300.0,
+  "startup_note": "Create (console) -> wait_ready returned",
+  "warmup_s": 4.1149,
+  "size": "512x512",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "latency_s": [
+    4.9596,
+    2.9927,
+    3.8164,
+    5.197,
+    5.3318,
+    3.101,
+    2.805,
+    4.0288,
+    5.1918,
+    4.0251
+  ],
+  "median_s": 4.02695,
+  "mean_s": 4.1449,
+  "prompts": [
+    "Pip, a tiny glowing forest spirit, more wisp than animal, with long leaf-like ears, big dark eyes with a bright glint and a small ghost-like cloak with a rippling hem; soft digital storybook illustration, dark navy night, soft aurora glow, no text. content, floating calmly in a cozy moss-lined hollow inside an old tree.",
+    "Pip, a tiny glowing forest spirit, more wisp than animal, with long leaf-like ears, big dark eyes with a bright glint and a small ghost-like cloak with a rippling hem; soft digital storybook illustration, dark navy night, soft aurora glow, no text. delighted, catching a glowing seed of light and chomping it, a ripple running down the cloak.",
+    "Pip, a tiny glowing forest spirit, more wisp than animal, with long leaf-like ears, big dark eyes with a bright glint and a small ghost-like cloak with a rippling hem; soft digital storybook illustration, dark navy night, soft aurora glow, no text. guarding, standing alert at the entrance of the hollow while fireflies drift by.",
+    "Pip, a tiny glowing forest spirit, more wisp than animal, with long leaf-like ears, big dark eyes with a bright glint and a small ghost-like cloak with a rippling hem; soft digital storybook illustration, dark navy night, soft aurora glow, no text. keeping warm, curled up beside a small glowing ember under falling snow.",
+    "Pip, a tiny glowing forest spirit, more wisp than animal, with long leaf-like ears, big dark eyes with a bright glint and a small ghost-like cloak with a rippling hem; soft digital storybook illustration, dark navy night, soft aurora glow, no text. carrying a lot, balancing a tall stack of tiny glowing seeds in its arms.",
+    "Pip, a tiny glowing forest spirit, more wisp than animal, with long leaf-like ears, big dark eyes with a bright glint and a small ghost-like cloak with a rippling hem; soft digital storybook illustration, dark navy night, soft aurora glow, no text. asleep, snuggled in a nest of leaves, cloak gently wrapped around itself.",
+    "Pip, a tiny glowing forest spirit, more wisp than animal, with long leaf-like ears, big dark eyes with a bright glint and a small ghost-like cloak with a rippling hem; soft digital storybook illustration, dark navy night, soft aurora glow, no text. thinking, three little motes of light circling above its head.",
+    "Pip, a tiny glowing forest spirit, more wisp than animal, with long leaf-like ears, big dark eyes with a bright glint and a small ghost-like cloak with a rippling hem; soft digital storybook illustration, dark navy night, soft aurora glow, no text. lighting up brightly with joy, cloak glowing from within.",
+    "Pip, a tiny glowing forest spirit, more wisp than animal, with long leaf-like ears, big dark eyes with a bright glint and a small ghost-like cloak with a rippling hem; soft digital storybook illustration, dark navy night, soft aurora glow, no text. dreaming, a faint dream bubble of stars and aurora above its sleeping head.",
+    "Pip, a tiny glowing forest spirit, more wisp than animal, with long leaf-like ears, big dark eyes with a bright glint and a small ghost-like cloak with a rippling hem; soft digital storybook illustration, dark navy night, soft aurora glow, no text. perking up its ears and peeking out of the hollow to welcome someone back."
+  ],
+  "assets": [
+    "pip-00.png",
+    "pip-01.png",
+    "pip-02.png",
+    "pip-03.png",
+    "pip-04.png",
+    "pip-05.png",
+    "pip-06.png",
+    "pip-07.png",
+    "pip-08.png",
+    "pip-09.png"
+  ]
+}

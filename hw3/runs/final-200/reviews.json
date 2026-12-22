@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "k01",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k02",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k03",
+  "verdict": "RETRY",
+  "problems": "The child's hair is a curly afro, not a curly bob as requested.; The robot kit is not 'large and clearly visible' - it's small and somewhat obscured.; The ghost's body doesn't have a wavy scalloped hem, and there's no visible air under it.; The child's skin tone is not deep brown, it's more of a medium brown."
+ },
+ {
+  "id": "k04",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k05",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k06",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k07",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k08",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k09",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k10",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k100",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k101",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k102",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k103",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k104",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k105",
+  "verdict": "RETRY",
+  "problems": "The child is reading a book, not using a scrapbook as requested.; The ghost's body doesn't have a wavy scalloped hem, and there's no empty air visible under it.; The scrapbook is not large and clearly visible."
+ },
+ {
+  "id": "k106",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k107",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k108",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k109",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k11",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k110",
+  "verdict": "RETRY",
+  "problems": "The jewelry making kit is not large and clearly visible. It appears to be a small box of beads, not a full kit.; The child is holding a small container of beads, not actively *using* a jewelry making kit (e.g., stringing beads, making a bracelet)."
+ },
+ {
+  "id": "k111",
+  "verdict": "RETRY",
+  "problems": "The child is *with* tracks, but not actively *using* them. They are looking at shoes, not building or playing with the tracks themselves.; The tracks are very small and not 'large and clearly visible' as requested."
+ },
+ {
+  "id": "k112",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k113",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k114",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k115",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k116",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k117",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k118",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k119",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k12",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k120",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k121",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k122",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k123",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k124",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k125",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k126",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k127",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k128",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k129",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k13",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k130",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k131",
+  "verdict": "RETRY",
+  "problems": "The child is interacting with roller skates, not tracks as requested in 'Must show'.; The tracks are not large and clearly visible as requested."
+ },
+ {
+  "id": "k132",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k133",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k134",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k135",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k136",
+  "verdict": "RETRY",
+  "problems": "The child appears younger than 18, and doesn't have the described mature face or long legs. The comic books are present, but not 'large and clearly visible' - the details are too small.; Pip's body doesn't have a wavy scalloped hem, and the air underneath isn't visible.; There is lettering visible on the comic book."
+ },
+ {
+  "id": "k137",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k138",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k139",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k14",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k140",
+  "verdict": "RETRY",
+  "problems": "The child appears much younger than 14, lacking the described mature face and adult-like height/build. The child's legs are not long and the face is not mature.; The fairy wand is small and not clearly visible as requested.; The child is wearing a full yellow suit, not pajamas as requested.; The ghost's body is too solid and doesn't have the 'empty air' underneath as described."
+ },
+ {
+  "id": "k141",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k142",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k143",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k144",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k145",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k146",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k147",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k148",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k149",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k15",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k150",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k151",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k152",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k153",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k154",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k155",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k156",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k157",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k158",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k159",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k16",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k160",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k161",
+  "verdict": "RETRY",
+  "problems": "The child in the image appears younger than 16, and doesn't have the described mature face or long legs. The child also has dark hair, not the specified olive skin tone. Pip's body doesn't have a wavy scalloped hem, and the air under it isn't visible. The snow appears more like white paint than soft falling snow. The scene doesn't bleed and fade into white paper at the edges as requested."
+ },
+ {
+  "id": "k162",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k163",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k164",
+  "verdict": "RETRY",
+  "problems": "The child is *wearing* the dance shoes, but not actively *using* them (dancing, practicing a pose, etc.). The prompt specifically requests the child 'using' the gift.; The dance shoes are not 'large and clearly visible' as requested. They are small and blend into the overall scene."
+ },
+ {
+  "id": "k165",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k166",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k167",
+  "verdict": "RETRY",
+  "problems": "The filament is not large and clearly visible. It's a small, thin strand and difficult to notice.; The child appears younger than 18, and doesn't have the 'tall like an adult with long legs and a mature face' description."
+ },
+ {
+  "id": "k168",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k169",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k17",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k170",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k171",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k172",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k173",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k174",
+  "verdict": "RETRY",
+  "problems": "The coding kit is a laptop, not a coding kit as described in the prompt. A coding kit implies more physical components than just a computer.; The child is sitting on a woven mat, not directly using the coding kit.; The ghost's body is more solid than a bedsheet ghost, lacking the wavy scalloped hem and empty air under it as described."
+ },
+ {
+  "id": "k175",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k176",
+  "verdict": "RETRY",
+  "problems": "The comic books are present, but the panels *within* the comic books contain lettering and logos, which the brief explicitly states must not be shown.; The child is reading the comic book, but the comic book is not 'large and clearly visible' - it's small and details are hard to make out."
+ },
+ {
+  "id": "k177",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k178",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k179",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k18",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k180",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k181",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k182",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k183",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k184",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k185",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k186",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k187",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k188",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k189",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k19",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k190",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k191",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k192",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k193",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k194",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k195",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k196",
+  "verdict": "RETRY",
+  "problems": "The tracks are not large and clearly visible as requested. They are small and blend into the snow.; The child's age is not clearly conveyed as 17. They appear younger.; The scene doesn't fully bleed and fade into clean white paper at the edges, it has a solid background."
+ },
+ {
+  "id": "k197",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k198",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k199",
+  "verdict": "RETRY",
+  "problems": "The child is looking *at* the lego set, but not *using* it. They are not actively building or playing with the lego set, just looking at the open box.; Pip's body doesn't have a wavy scalloped hem, and there's no empty air visible under it."
+ },
+ {
+  "id": "k20",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k200",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k21",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k22",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k23",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k24",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k25",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k26",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k28",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k29",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k30",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k32",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k33",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k34",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k35",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k37",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k38",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k39",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k41",
+  "verdict": "RETRY",
+  "problems": "The child appears much younger than 15, and does not have the described mature face and adult-like build. The child also does not have brown skin.; The magic kit is present, but not 'large and clearly visible' - it's a relatively small box.; The child is wearing star-print pajamas, but they are navy blue, not as described.; The ghost's body is not a 'smooth white sheet' - it appears more solid and fluffy.; The ghost's snout does not have a 'tiny pink tip'."
+ },
+ {
+  "id": "k42",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k43",
+  "verdict": "RETRY",
+  "problems": "The child is *holding* the tiara, not *using* it (wearing it).; The tiara is small and not clearly visible.; The ghost's body doesn't have a wavy scalloped hem or empty air underneath it.; The illustration style is more polished and less 'loose watercolor and delicate ink vignette' than requested."
+ },
+ {
+  "id": "k44",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k45",
+  "verdict": "RETRY",
+  "problems": "The child appears much younger than 15, looking more like a toddler. The description specifies a tall, adult-like 15-year-old.; The child's pigtails are not clearly visible, and the star-print pajamas are not distinct enough.; Pip's design doesn't fully match the description; the snout is too long and the body isn't wavy/scalloped.; The background is too detailed and lacks the 'icy blue and silver' color scheme and 'soft round bokeh orbs' as requested."
+ },
+ {
+  "id": "k46",
+  "verdict": "RETRY",
+  "problems": "The child is wearing a princess dress, but the prompt specifies striped pajamas *and* a princess dress. The child should be wearing both.; The prompt requests a 'tall' child, 'like an adult with long legs and a mature face'. The child in the image appears young and not particularly tall.; The prompt specifies 'icy blue and silver' for the background, but the background is mostly white with a slight blue tint.; The prompt requests 'soft falling snow', but the snow appears more like static."
+ },
+ {
+  "id": "k47",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k48",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k49",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k50",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k51",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k52",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k53",
+  "verdict": "RETRY",
+  "problems": "The child is using a bowl, but the prompt specifically requests 'baking supplies' which implies more than just one item. The baking supplies should be large and clearly visible.; The child appears younger than 17, and doesn't have the described 'long legs and mature face'.; The ghost's body doesn't have a wavy scalloped hem."
+ },
+ {
+  "id": "k54",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k55",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k56",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k57",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k58",
+  "verdict": "RETRY",
+  "problems": "The child in the image appears much younger than the specified 17 years old. They lack the 'tall like an adult with long legs and a mature face' description.; The roller skates are present but not 'large and clearly visible' as requested. They are small and somewhat blended into the scene.; The ghost's snout is not ending in a 'tiny pink tip' as described in the prompt."
+ },
+ {
+  "id": "k59",
+  "verdict": "RETRY",
+  "problems": "The child appears much younger than 15, and does not have the described mature face and adult-like build. The child is wearing a ballet *skirt* and top, but the prompt requests a full ballet *outfit* which implies more than just those two pieces. The snow is white, not cream-colored as requested. The child is wearing sneakers, not pajamas as requested."
+ },
+ {
+  "id": "k60",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k61",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k62",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k63",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k64",
+  "verdict": "RETRY",
+  "problems": "There is lettering on the construction toy (KOMU).; The child is interacting with the construction toy, but it isn't clearly visible as 'construction toys' - it's a specific vehicle. The prompt asks for 'construction toys' which implies building blocks or a set, not a pre-built vehicle."
+ },
+ {
+  "id": "k65",
+  "verdict": "RETRY",
+  "problems": "The child is wearing striped pajamas and red shoes, but the prompt specifically requests 'dance shoes' which should be 'large and clearly visible'. The current shoes do not appear to be dance shoes.; The prompt requests a 13-year-old who looks 'tall like an adult with long legs and a mature face'. The child in the image appears younger and less mature.; The prompt requests a 'curly bob' hairstyle, but the child's hair is more wavy than a bob."
+ },
+ {
+  "id": "k66",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k67",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k68",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k69",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k70",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k71",
+  "verdict": "RETRY",
+  "problems": "The child is *with* a sewing kit, but not actively *using* it. They are looking at it, not sewing.; The description asks for watercolor and ink, but the image appears to be fully digital painting.; The description asks for a misty forest, but the forest is very clear and defined.; The description asks for a pale frosty white-blue background, but the background is mostly white with some blue.; The description asks for soft falling snow, but the snow is more like a dusting on the trees."
+ },
+ {
+  "id": "k72",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k73",
+  "verdict": "RETRY",
+  "problems": "The child is holding a jewel rather than wearing a tiara. The tiara is on their head, but they are not *using* it as requested in the 'Must show' section.; The child appears younger than 14, and doesn't have the described mature face and adult-like build.; The background is too detailed and lacks the 'bleeding and fading into clean white paper' effect described in the prompt."
+ },
+ {
+  "id": "k74",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k75",
+  "verdict": "RETRY",
+  "problems": "The fishing guide is present, but the child is holding a book and a fishing *rod*, not a fishing guide. The prompt specifically requests the child to be *using* the fishing guide.; Pip's body is not a sheet with a wavy scalloped hem and empty air under it, it's a solid shape.; The illustration is too crisp and detailed, it should be loose watercolor and delicate ink, more vignette-like. It currently looks digitally rendered and polished.; The background is not pale frosty white-blue, icy blue and silver. It's more of a standard winter scene with white and green.; The scene doesn't bleed and fade into clean white paper at the edges."
+ },
+ {
+  "id": "k76",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k77",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k78",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k79",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k80",
+  "verdict": "RETRY",
+  "problems": "The child is not tall like an adult with long legs and a mature face. They appear younger than 13.; The books are present but not 'large and clearly visible' - they are small and the text is unreadable.; The ghost's body does not have a wavy scalloped hem or empty air under it.; The child is wearing purple pajamas, not lavender.; The background is not pale frosty white-blue, icy blue and silver. It's more generally blue and white."
+ },
+ {
+  "id": "k81",
+  "verdict": "RETRY",
+  "problems": "The child appears much younger than 14, and does not have the described mature face or adult-like height/legs. The child has short hair, not pigtails. Pip's body is not clearly a bedsheet with a wavy scalloped hem and empty air underneath. The description specifies a 'misty forest' but the background is quite clear. The child is holding a lantern, which wasn't in the prompt."
+ },
+ {
+  "id": "k82",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k83",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k84",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k85",
+  "verdict": "RETRY",
+  "problems": "The child is *holding* the basketball, not *using* it. The prompt specifically requests the child 'using' the basketball, implying action like dribbling or shooting.; The description asks for a buzz cut, but the child in the image has short hair, not a buzz cut.; The description asks for a tall and slim child with long legs, but the child in the image appears more average in proportion."
+ },
+ {
+  "id": "k86",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k87",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k88",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k89",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k90",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k91",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k92",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k93",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k94",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k95",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k96",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k97",
+  "verdict": "RETRY",
+  "problems": "The child appears much younger than 17, lacking the 'tall like an adult with long legs and a mature face' description. The braids are present, but the overall appearance is not consistent with a 17-year-old.; The ghost, Pip, is missing the 'wavy scalloped hem and empty air under it' detail. It appears as a solid shape.; The telescope, while present, isn't described as 'large and clearly visible' - it's relatively small in the scene."
+ },
+ {
+  "id": "k98",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k99",
+  "verdict": "PASS",
+  "problems": ""
+ }
+]

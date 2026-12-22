@@ -1,0 +1,51 @@
+{
+  "records": 200,
+  "completed_records": 200,
+  "outcome": "Finished all groups within limits. 200 of 200 orders have a complete PNG; 170 of 200 reviewed pictures passed the judge.",
+  "job_ids": [
+    "aijob-e00rqm5xy6gzyz339x",
+    "aijob-e00xsg3pwk31ge7qe6",
+    "aijob-e00vb2x3vrf67bpqw4",
+    "aijob-e00r7xpzf1pwj0wj18",
+    "aijob-e00b8szwmba5wmx0e7",
+    "aijob-e00h8r5bq90yt02m6f",
+    "aijob-e00bvt2kww8qd19a39",
+    "aijob-e00afq9p1m8ta26cyx",
+    "aijob-e00akvgep6f44kg5ch"
+  ],
+  "peak_parallel_jobs": 2,
+  "actual_wall_min": 45.4,
+  "total_cost_usd": 2.7722,
+  "accepted_illustrations": 170,
+  "reviewed_illustrations": 200,
+  "completed_before_interruption": [
+    "k01",
+    "k02",
+    "k03",
+    "k04",
+    "k05"
+  ],
+  "generated_on_resume": [
+    "k06",
+    "k07",
+    "k08",
+    "k09",
+    "k10",
+    "k11",
+    "k12",
+    "k13",
+    "k14",
+    "k15",
+    "k16",
+    "k17",
+    "k18",
+    "k19",
+    "k20",
+    "k21",
+    "k22",
+    "k23",
+    "k24",
+    "k25"
+  ],
+  "regenerated_count": 0
+}

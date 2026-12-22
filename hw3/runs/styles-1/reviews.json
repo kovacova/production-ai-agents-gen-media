@@ -1,0 +1,218 @@
+[
+  {
+    "id": "s01-k27",
+    "style": "watercolor-ink",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 566,
+    "tokens_out": 26
+  },
+  {
+    "id": "s01-k40",
+    "style": "watercolor-ink",
+    "age": "17",
+    "verdict": "RETRY",
+    "problems": "The child in the image appears much younger than the specified age of 17. They look around 7-8 years old.; The child is *looking at* the tower, not actively *building* it as requested. The prompt asks for the child to be happily building.; There is a signature visible in the bottom left corner, which violates the 'Must not show' rule.",
+    "tokens_in": 572,
+    "tokens_out": 137
+  },
+  {
+    "id": "s02-k27",
+    "style": "midcentury-gouache",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 578,
+    "tokens_out": 26
+  },
+  {
+    "id": "s02-k40",
+    "style": "midcentury-gouache",
+    "age": "17",
+    "verdict": "RETRY",
+    "problems": "The child is described as 17 years old, but appears much younger in the illustration.; There is lettering/a signature visible at the bottom of the image, which the brief states must not be shown.",
+    "tokens_in": 584,
+    "tokens_out": 100
+  },
+  {
+    "id": "s03-k27",
+    "style": "colored-pencil",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 563,
+    "tokens_out": 26
+  },
+  {
+    "id": "s03-k40",
+    "style": "colored-pencil",
+    "age": "17",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 569,
+    "tokens_out": 26
+  },
+  {
+    "id": "s04-k27",
+    "style": "paper-collage",
+    "age": "4",
+    "verdict": "RETRY",
+    "problems": "The child is holding two microphones instead of one.; The child's pajamas have polka dots, the brief asks for 'cozy pajamas' which doesn't necessarily imply a pattern.",
+    "tokens_in": 567,
+    "tokens_out": 99
+  },
+  {
+    "id": "s04-k40",
+    "style": "paper-collage",
+    "age": "17",
+    "verdict": "RETRY",
+    "problems": "The child is standing *on* the building blocks, not building *with* them. The prompt specifically asks for the child to be *using* the blocks to build a tower.; The child is described as 17 years old, but appears much younger in the image.",
+    "tokens_in": 573,
+    "tokens_out": 130
+  },
+  {
+    "id": "s05-k27",
+    "style": "painterly-anime",
+    "age": "4",
+    "verdict": "RETRY",
+    "problems": "There is a signature/logo in the bottom right corner of the image.; The prompt specifies 'cozy pajamas' but the pajamas in the image appear to be a single piece suit.",
+    "tokens_in": 571,
+    "tokens_out": 81
+  },
+  {
+    "id": "s05-k40",
+    "style": "painterly-anime",
+    "age": "17",
+    "verdict": "RETRY",
+    "problems": "There is a logo in the bottom right corner of the image.",
+    "tokens_in": 577,
+    "tokens_out": 64
+  },
+  {
+    "id": "s06-k27",
+    "style": "clay-3d",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 570,
+    "tokens_out": 26
+  },
+  {
+    "id": "s06-k40",
+    "style": "clay-3d",
+    "age": "17",
+    "verdict": "RETRY",
+    "problems": "The child appears to be much younger than 17 years old. The prompt specifies a 17-year-old teenager.; Pip is depicted as a bunny-eared ghost, but the prompt specifies bunny *ears* on a ghost, not a bunny-shaped ghost.; The diorama is not clearly visible.",
+    "tokens_in": 576,
+    "tokens_out": 155
+  },
+  {
+    "id": "s07-k27",
+    "style": "cozy-digital",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 568,
+    "tokens_out": 43
+  },
+  {
+    "id": "s07-k40",
+    "style": "cozy-digital",
+    "age": "17",
+    "verdict": "RETRY",
+    "problems": "The child appears to be much younger than 17 years old. The prompt specifies a 17-year-old teenager.; The building blocks are present, but not 'large and clearly visible' as requested. They are small relative to the child and somewhat blended into the background.",
+    "tokens_in": 574,
+    "tokens_out": 139
+  },
+  {
+    "id": "s08-k27",
+    "style": "linocut",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 569,
+    "tokens_out": 26
+  },
+  {
+    "id": "s08-k40",
+    "style": "linocut",
+    "age": "17",
+    "verdict": "RETRY",
+    "problems": "The prompt specifies a 'tall 17-year-old teenager' but the image does not show a person, only ghosts and building blocks. The child is missing.; The prompt asks for 'cozy pajamas' which are not present as there is no child.",
+    "tokens_in": 575,
+    "tokens_out": 194
+  },
+  {
+    "id": "s09-k27",
+    "style": "needle-felt",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 565,
+    "tokens_out": 16
+  },
+  {
+    "id": "s09-k40",
+    "style": "needle-felt",
+    "age": "17",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 571,
+    "tokens_out": 26
+  },
+  {
+    "id": "s10-k27",
+    "style": "risograph",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 565,
+    "tokens_out": 16
+  },
+  {
+    "id": "s10-k40",
+    "style": "risograph",
+    "age": "17",
+    "verdict": "RETRY",
+    "problems": "The illustration depicts a ghost and building blocks, but does not show a child using the building blocks. The prompt specifically requests a child building with the blocks.; The prompt states the child is a 17-year-old teenager, but the illustration shows a ghost as the primary figure interacting with the blocks.",
+    "tokens_in": 571,
+    "tokens_out": 228
+  },
+  {
+    "id": "s11-k27",
+    "style": "chalk-pastel",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 564,
+    "tokens_out": 26
+  },
+  {
+    "id": "s11-k40",
+    "style": "chalk-pastel",
+    "age": "17",
+    "verdict": "RETRY",
+    "problems": "The child appears much younger than 17 years old. The prompt specifies a 17-year-old teenager.; The child is wearing a striped shirt, not pajamas as requested.; There is a signature visible in the bottom right corner, which is lettering and therefore violates the 'Must not show' rule.",
+    "tokens_in": 570,
+    "tokens_out": 144
+  },
+  {
+    "id": "s12-k27",
+    "style": "crayon-naive",
+    "age": "4",
+    "verdict": "PASS",
+    "problems": "",
+    "tokens_in": 570,
+    "tokens_out": 46
+  },
+  {
+    "id": "s12-k40",
+    "style": "crayon-naive",
+    "age": "17",
+    "verdict": "RETRY",
+    "problems": "The prompt specifies a 17-year-old teenager, but the illustration does not show a person at all. It only shows building blocks and a ghost.",
+    "tokens_in": 576,
+    "tokens_out": 107
+  }
+]

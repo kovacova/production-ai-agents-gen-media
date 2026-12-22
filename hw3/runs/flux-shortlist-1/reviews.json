@@ -1,0 +1,202 @@
+[
+ {
+  "id": "f1x-k100",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f1x-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f1x-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f1x-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f1x-k38",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f1x-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f1x-k45",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f1x-k74",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f2x-k100",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f2x-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f2x-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f2x-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f2x-k38",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f2x-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f2x-k45",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f2x-k74",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f3x-k100",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f3x-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f3x-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f3x-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f3x-k38",
+  "verdict": "RETRY",
+  "problems": "The ghost, Pip, is a bunny, not a ghost with a bunny head. The description specifies a bedsheet ghost *with* a bunny head, not just a bunny.; The child appears much younger than 10 years old."
+ },
+ {
+  "id": "f3x-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f3x-k45",
+  "verdict": "RETRY",
+  "problems": "The child is *holding* the tiara, not *using* it (wearing it).; The ghost is a bunny, not a bedsheet ghost with a bunny head.; The child is not 15 years old and does not look almost grown-up."
+ },
+ {
+  "id": "f3x-k74",
+  "verdict": "RETRY",
+  "problems": "The child is *holding* the wand, but not actively *using* it (e.g., casting a spell, pointing it at something with intent).; The ghost's head is a bunny head, but the body is not a bedsheet ghost as described. It's more of a rounded, fluffy shape.; The sky is purple and green, not teal and lavender as requested."
+ },
+ {
+  "id": "f4x-k100",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f4x-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f4x-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f4x-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f4x-k38",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f4x-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f4x-k45",
+  "verdict": "RETRY",
+  "problems": "The child in the image appears much younger than the specified age of 15. They look more like a 5-year-old. Pip's design is more bunny than ghost, lacking the sheet-like body and scalloped hem described in the prompt. The tiara is present but not 'large and clearly visible' as requested - it's quite small.; The description specifies 'two pigtails' but the image shows a single ponytail."
+ },
+ {
+  "id": "f4x-k74",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f5x-k100",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f5x-k27",
+  "verdict": "RETRY",
+  "problems": "The illustration does not appear to be stitched or embroidered as requested. It looks like a photograph with a digitally added ghost and border.; The ghost's body does not have a wavy scalloped hem or empty air underneath it.; The border motifs are not clearly cross-stitch or satin stitch, and the thread texture is not visible.; The child's hair is not described as messy in the illustration."
+ },
+ {
+  "id": "f5x-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f5x-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f5x-k38",
+  "verdict": "RETRY",
+  "problems": "The child is using a laptop, not design software as specified in the prompt.; The embroidery is not clearly Slavic folk embroidery.; The pajamas are striped, but not the focus of the scene.; The thread texture is not visible.; The ghost's body does not have a wavy scalloped hem, and there is no empty air visible under it."
+ },
+ {
+  "id": "f5x-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "f5x-k45",
+  "verdict": "RETRY",
+  "problems": "The child is holding the tiara, not wearing it. The prompt specifically states the child should be *using* the tiara, implying it should be on their head.; The child appears much younger than 15. They look closer to 8-10 years old.; The background border is present, but the description asks for 'small stitched pine trees and snowflakes' which are not clearly visible, and the description asks for 'red and evergreen Christmas motifs' which is not fully reflected in the border's color scheme."
+ },
+ {
+  "id": "f5x-k74",
+  "verdict": "PASS",
+  "problems": ""
+ }
+]

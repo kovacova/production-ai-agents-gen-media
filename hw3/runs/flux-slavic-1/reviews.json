@@ -1,0 +1,102 @@
+[
+ {
+  "id": "l01-k27",
+  "verdict": "RETRY",
+  "problems": "The bunny, Pip, does not appear to be a ghost. It is a solid white bunny, not translucent or ethereal.; The bunny is not in a three-quarter side profile as requested.; The child's hair is not short and messy as requested."
+ },
+ {
+  "id": "l01-k40",
+  "verdict": "RETRY",
+  "problems": "The character appears to be a child, not a 17-year-old teenager who looks almost grown-up.; The building blocks are visible, but not 'large and clearly visible' as requested. They appear small relative to the character.; Pip is not in a three-quarter side profile, it's more of a front view.; The character has sandals on, not bare feet as implied by pajamas."
+ },
+ {
+  "id": "l02-k27",
+  "verdict": "RETRY",
+  "problems": "The background is not 'Symmetrical layered colored paper, rooster and flower motifs, bold flat colors' as requested. It appears to be a plain wall with paper cutouts that don't have the described style.; The child's hair is not 'short messy hair' as requested, it is longer and more styled.; Pip is not exactly like the reference image, it is a different style of bunny.; The scene does not have the 'storybook' feel, it looks like a photograph."
+ },
+ {
+  "id": "l02-k40",
+  "verdict": "RETRY",
+  "problems": "The background does not reflect the 'Polish wycinanki folk paper-cut' style with rooster and flower motifs, and bold flat colors. It's a simple pastel background with flower cutouts.; The teenager is described as 'tall' and 'almost grown-up' (17 years old) but appears much younger in the image.; The building blocks are visible, but not 'large and clearly visible' as requested - they are relatively small in the scene."
+ },
+ {
+  "id": "l03-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "l03-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "l04-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "l04-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "l05-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "l05-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "l06-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "l06-k40",
+  "verdict": "RETRY",
+  "problems": "The character is described as a 17-year-old teenager, but appears to be a young child in the image.; The building blocks are present, but not 'large and clearly visible' as requested - they are small and somewhat blended into the background.; The ghost bunny does not match the description of 'seen in three-quarter side profile, exactly like the reference image' - a reference image was not provided, but the bunny is facing forward."
+ },
+ {
+  "id": "l07-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "l07-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "l08-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "l08-k40",
+  "verdict": "RETRY",
+  "problems": "The character is depicted as a child, not a 17-year-old teenager who looks almost grown-up.; The building blocks are visible, but not 'large and clearly visible' as requested. They appear small relative to the character.; Pip is not floating, and is not in a three-quarter side profile as requested."
+ },
+ {
+  "id": "l09-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "l09-k40",
+  "verdict": "RETRY",
+  "problems": "The subject is a child, not a 17-year-old teenager as specified in the prompt.; The style is not painted wooden matryoshka doll style, nor does it feature folk florals or round shapes as requested.; The building blocks are present, but not large and clearly visible as requested."
+ },
+ {
+  "id": "l10-k27",
+  "verdict": "RETRY",
+  "problems": "The child's hair is long and curly, not short and messy as requested.; The child appears to be younger than 4 years old.; Pip's design doesn't match the description of a 'ghost bunny' - it looks like a standard cartoon bunny. It also doesn't match the reference image.; The embroidery is not clearly visible stitches, it looks like a flat design."
+ },
+ {
+  "id": "l10-k40",
+  "verdict": "RETRY",
+  "problems": "The character is described as a 17-year-old teenager, but appears much younger in the image.; The character is described as having a short curly afro and medium skin, but the image shows curly brown hair and light skin.; Pip is described as a ghost bunny with no arms and legs, but the image shows Pip with arms.; The character is described as wearing sunny yellow pajamas, but the pajamas appear more orange in the image.; The building blocks are not 'large and clearly visible' as requested, they are small and blend into the background."
+ }
+]

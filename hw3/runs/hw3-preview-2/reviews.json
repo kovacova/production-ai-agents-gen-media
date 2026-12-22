@@ -1,0 +1,27 @@
+[
+ {
+  "id": "k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k31",
+  "verdict": "RETRY",
+  "problems": "The child is *near* the easel, but not actively *using* it. They are looking at it but not painting or drawing.; There is lettering/a logo in the bottom right corner of the image."
+ },
+ {
+  "id": "k35",
+  "verdict": "RETRY",
+  "problems": "The prompt specifies the child is 'happily playing with their new patterns' but the illustration doesn't clearly show what these patterns are or how the child is interacting with them. The pajamas have a pattern, but it's not the focus and doesn't seem to be what the prompt intends.; Pip is luminous white, but appears more grey in the image."
+ },
+ {
+  "id": "k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "k40",
+  "verdict": "RETRY",
+  "problems": "The child appears to be much younger than 17 years old. The prompt specifies a 17-year-old teenager.; The child is building with blocks, but the prompt asks for 'building blocks' which implies a specific type of block (like LEGOs). The image shows a more generic block style."
+ }
+]

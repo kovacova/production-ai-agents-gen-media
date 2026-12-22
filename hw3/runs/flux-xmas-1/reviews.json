@@ -1,0 +1,122 @@
+[
+ {
+  "id": "d01-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "d01-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "d01-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "d01-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "d02-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "d02-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "d02-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "d02-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w01-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w01-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w01-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w01-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w02-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w02-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w02-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w02-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w03-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w03-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w03-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w03-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w04-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w04-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w04-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w04-k40",
+  "verdict": "PASS",
+  "problems": ""
+ }
+]

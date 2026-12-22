@@ -1,0 +1,82 @@
+[
+ {
+  "id": "w01-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w01-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w01-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w01-k40",
+  "verdict": "RETRY",
+  "problems": "The character appears to be a child, but the prompt specifies a 'tall 17-year-old teenager who looks almost grown-up'. The character in the image looks much younger than 17.; Pip the ghost bunny is not in a three-quarter side profile as requested, and doesn't quite match the description (no arms/legs).; The building blocks are present, but not 'large and clearly visible' - they are small and somewhat blended into the background."
+ },
+ {
+  "id": "w02-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w02-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w02-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w02-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w03-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w03-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w03-k36",
+  "verdict": "RETRY",
+  "problems": "The filament is not large and clearly visible. It's a very thin line and hard to notice.; The trees do not fade from deep green to pale mist, they are consistently dark green."
+ },
+ {
+  "id": "w03-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w04-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w04-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w04-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w04-k40",
+  "verdict": "PASS",
+  "problems": ""
+ }
+]

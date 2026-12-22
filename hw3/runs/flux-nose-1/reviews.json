@@ -1,0 +1,82 @@
+[
+ {
+  "id": "s04-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s04-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s04-k35",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s04-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s04-k40",
+  "verdict": "RETRY",
+  "problems": "The character is described as a 17-year-old teenager, but appears much younger in the illustration.; The building blocks are present, but not 'large and clearly visible' as requested. They are small relative to the character.; The sky is lavender and teal, but the prompt requests a teal and lavender sky - the order is reversed.; Pip's snout does not have a tiny pink tip."
+ },
+ {
+  "id": "s07-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s07-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s07-k35",
+  "verdict": "RETRY",
+  "problems": "The creature beside the child is a white rabbit, not a ghost bunny with no arms and legs. It has legs and a solid form.; The patterns are present, but they are small and not 'large and clearly visible' as requested."
+ },
+ {
+  "id": "s07-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s07-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s21-k27",
+  "verdict": "RETRY",
+  "problems": "The art style is not blocky voxel art as requested. It's a more polished 3D render.; The scene doesn't clearly show daylight turning to twilight, it's more consistently twilight.; The child's hair is curly, not short and messy as requested."
+ },
+ {
+  "id": "s21-k40",
+  "verdict": "RETRY",
+  "problems": "The character appears to be a child, but the brief specifies a 'tall 17-year-old teenager who looks almost grown-up'.; The art style is not blocky voxel art, it's more of a 3D render with a slightly pixelated look.; Pip's design doesn't fully match the description - it has legs and a more traditional bunny shape, not a ghost bunny with no limbs.; The scene is more daylight than 'daylight turning to twilight'."
+ },
+ {
+  "id": "s22-k27",
+  "verdict": "RETRY",
+  "problems": "The illustration is not low-resolution 16x16 pixel art, it's a more detailed, smooth rendering.; The textures are not blocky, and the overall style doesn't match the crisp nearest-neighbor pixel art description.; The child and Pip are not blocky as requested."
+ },
+ {
+  "id": "s22-k40",
+  "verdict": "RETRY",
+  "problems": "The illustration does not match the requested art style of low-resolution 16x16 pixel art. It appears to be a more polished, higher-resolution style.; The child is depicted as younger than the specified 17 years old.; The textures are not low-resolution and blocky as requested.; The background is not a 'cozy forest of blocky trees at dusk' in a crisp nearest-neighbor pixel art style."
+ },
+ {
+  "id": "s23-k27",
+  "verdict": "RETRY",
+  "problems": "The scene is not a voxel diorama, it's a photorealistic image.; The child and Pip are not built from tiny cubes.; The child's hair is not short and messy, and their skin tone is different.; Pip is not in a three-quarter side profile, and doesn't match the reference image description.; The forest island is not built from cubes."
+ },
+ {
+  "id": "s23-k40",
+  "verdict": "RETRY",
+  "problems": "The character is a child, but the prompt specified a 17-year-old teenager.; The building blocks are not voxel/cube-built as requested, they are rectangular prisms.; Pip is not in a three-quarter side profile."
+ }
+]

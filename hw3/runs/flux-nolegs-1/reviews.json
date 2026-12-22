@@ -1,0 +1,122 @@
+[
+ {
+  "id": "s04a-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s04a-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s04a-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s04b-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s04b-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "s04b-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w01a-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w01a-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w01a-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w01b-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w01b-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w01b-k40",
+  "verdict": "RETRY",
+  "problems": "The scene depicts two children building with blocks, but the brief specifies a single 17-year-old teenager.; The age of the child is incorrect. The brief asks for a 17 year old, the image shows children.; The ghost's design doesn't fully match the description - the body isn't a sheet with a wavy scalloped hem and there's no empty air under it.; The building blocks are present, but aren't 'large and clearly visible' as requested."
+ },
+ {
+  "id": "w02a-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w02a-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w02a-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w02b-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w02b-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w02b-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w03a-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w03a-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w03a-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w03b-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "w03b-k36",
+  "verdict": "RETRY",
+  "problems": "The filament is not large and clearly visible. It's a thin string.; The child is holding the string, but it's not clear they are 'playing with' the filament. The action is not apparent.; The background fades to white at the top and sides, but not as generously as requested."
+ },
+ {
+  "id": "w03b-k40",
+  "verdict": "PASS",
+  "problems": ""
+ }
+]

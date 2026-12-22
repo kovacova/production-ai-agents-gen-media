@@ -1,0 +1,182 @@
+[
+ {
+  "id": "p1x-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p1x-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p1x-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p1x-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p1x-k45",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p1x-k74",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p2x-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p2x-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p2x-k36",
+  "verdict": "RETRY",
+  "problems": "The filament is not large and clearly visible, it's a thin string.; The ghost's body does not have a wavy scalloped hem and empty air is not visible under it.; The lanterns are not paper lanterns, they are metal.; The fairy lights are string lights, not bokeh orbs."
+ },
+ {
+  "id": "p2x-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p2x-k45",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p2x-k74",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p3x-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p3x-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p3x-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p3x-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p3x-k45",
+  "verdict": "RETRY",
+  "problems": "The child in the illustration appears much younger than the specified 15 years old. They lack the 'tall like an adult with long legs and a mature face' description.; The child has pigtails, but the prompt specifies *two* pigtails.; Pip's body is not a smooth white sheet with a wavy scalloped hem and empty air under it, it's more solid and lacks the described features.; The tiara, while present, isn't described as 'large and clearly visible' - it's relatively small.; The child's skin tone is not explicitly brown."
+ },
+ {
+  "id": "p3x-k74",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p4x-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p4x-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p4x-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p4x-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p4x-k45",
+  "verdict": "RETRY",
+  "problems": "The child in the image appears much younger than the specified 15 years old. They lack the 'tall like an adult with long legs and a mature face' description.; The child has braids instead of pigtails.; The tiara is present but small and not 'large and clearly visible' as requested.; The ghost's body doesn't have a wavy scalloped hem, and the air underneath isn't visible.; The child is not 'happily using' the tiara - they are simply wearing it."
+ },
+ {
+  "id": "p4x-k74",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p5x-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p5x-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p5x-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p5x-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p5x-k45",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p5x-k74",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p6x-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p6x-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p6x-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p6x-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p6x-k45",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "p6x-k74",
+  "verdict": "PASS",
+  "problems": ""
+ }
+]

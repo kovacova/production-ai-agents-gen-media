@@ -1,0 +1,72 @@
+[
+ {
+  "id": "c01-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "c01-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "c02-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "c02-k40",
+  "verdict": "RETRY",
+  "problems": "The character is described as a 17-year-old teenager, but appears much younger in the illustration.; The background elements (oxen, flowers, snowy village) are present but don't strongly convey a 'Cheerful Maritime naive folk painting' style.; The building blocks are visible, but not 'large and clearly visible' as requested - they appear relatively small in relation to the character."
+ },
+ {
+  "id": "c03-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "c03-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "c04-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "c04-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "c05-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "c05-k40",
+  "verdict": "RETRY",
+  "problems": "The image style is not 1970s Canadian cut-out animation. It appears to be 3D rendered. The background is not textured paper. The character is not quite 17, appearing younger. The building blocks are not 'large and clearly visible' - they are small and somewhat blended into the image.; The character's age is off. The prompt specifies 17, but the image depicts a much younger child."
+ },
+ {
+  "id": "c06-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "c06-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "c07-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "c07-k40",
+  "verdict": "PASS",
+  "problems": ""
+ }
+]

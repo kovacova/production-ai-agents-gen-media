@@ -1,0 +1,42 @@
+[
+ {
+  "id": "d01-k27",
+  "verdict": "RETRY",
+  "problems": "The child is wearing a hoodie with a forest print, not mint green pajamas as specified in the brief.; Pip is not integrated *into* the child's silhouette as a double exposure, but is instead positioned next to the child.; The forest within the child's silhouette is not at twilight, it is brightly lit.; The child's hair is not described as messy, it is neat."
+ },
+ {
+  "id": "d01-k31",
+  "verdict": "RETRY",
+  "problems": "The child's silhouette is not filled with a misty pine forest at twilight. The image on the canvas is a forest scene, but the child is not silhouetted *with* the forest.; Pip, the ghost bunny, is not visible in the image.; The child does not have brown skin or wavy shoulder-length hair as described in the prompt."
+ },
+ {
+  "id": "d01-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "d01-k40",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "d02-k27",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "d02-k31",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "d02-k36",
+  "verdict": "PASS",
+  "problems": ""
+ },
+ {
+  "id": "d02-k40",
+  "verdict": "RETRY",
+  "problems": "The person in the image appears to be a teenager, not a child as requested in 'Must show: a child using this gift: building blocks.'; The description specifies a 'small white ghost bunny' but the bunny in the image is not transparent or ghostly."
+ }
+]
