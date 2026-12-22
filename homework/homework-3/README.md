@@ -27,7 +27,7 @@ Q3 covers only the final run, as the homework asks. This is everything, previews
 | Part | Cost | Source |
 |---|---|---|
 | Final run, H100 Spot | ≈ $1.82 billed ($2.76 estimated, 1.28 GPU hours) | Nebius usage, and [details.json](runs/hw3-pip/details.json) |
-| Final run, class judge | $0.017 (200 reviews) | Token counts in details.json |
+| Final run, class judge | $0.017 (200 reviews, included in the Token Factory row) | Token counts in details.json |
 | All preview and style rounds, H100 Spot | ≈ $5.48 billed (about 15 test Jobs) | Nebius usage before the final run |
 | All judges and evals on Token Factory | ≈ $0.21: 1,536 calls, 1.59 M tokens in, 0.17 M out | Cached results, at Gemma 3 27B's list price ($0.10 / $0.30 per M) |
 | Object storage | $0.03 | Nebius usage |
