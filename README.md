@@ -1,6 +1,6 @@
-# Production AI Agents for Generative Media: Homework
+# Production AI Agents for Generative Media
 
-My homework for the DataTalksClub course [Production AI Agents for Generative Media](https://github.com/DataTalksClub/production-ai-agents-for-media-generation).
+My homework and capstone for the DataTalksClub course [Production AI Agents for Generative Media](https://github.com/DataTalksClub/production-ai-agents-for-media-generation).
 
 <img src="hw3/runs/final-200/k120-frosty-blue.png" width="400" alt="A girl in a lilac dress with Pip in a snowy forest"> <img src="hw3/runs/final-200/k135-blush-lavender.png" width="400" alt="A child in an astronaut costume and plaid pajamas with Pip">
 
@@ -91,3 +91,6 @@ The cost per asset at N = 1000 is `F / N + c`:
 - Error analysis of the final 200, by failure type, palette and age, plus where the two judges disagree and the top 5 fixes: [ERROR-ANALYSIS.md](hw3/ERROR-ANALYSIS.md)
 - How the prompt and style developed over 11 rounds, with the failures each round found: [PROMPT-NOTES.md](hw3/PROMPT-NOTES.md)
 
+## Capstone
+
+In planning. It will live in [capstone/](capstone/).
