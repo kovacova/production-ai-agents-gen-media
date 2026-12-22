@@ -1,6 +1,6 @@
 """Pip with his pointy snout in 25 more styles, 2 orders each. nose_test.py covers the other five.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python my-homework/hw3/all_styles.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/all_styles.py
 
 One Spot Job, 50 pictures, about $0.30 to $0.40.
 """

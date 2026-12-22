@@ -5,9 +5,9 @@ went wrong: marshmallow Pip, bunny ears on the kids, teens drawn as toddlers, tw
 signatures, and broken anatomy. This suite scores each failure separately, so preview rounds, styles and models
 can be compared criterion by criterion.
 
-    uv run python my-homework/hw3/eval_pip.py runs/marshmallow-pip runs/hw3-preview-2 runs/styles-1 runs/hw3-flux-1
+    uv run python <path to this repo>/homework/homework-3/eval_pip.py runs/marshmallow-pip runs/hw3-preview-2 runs/styles-1 runs/hw3-flux-1
 
-Folders are relative to hw3/. Each PNG's name must contain its order ID (k27.png, s05-k27.png).
+Folders are relative to homework/homework-3/. Each PNG's name must contain its order ID (k27.png, s05-k27.png).
 The order's age and hero gift come from kids-200-original.csv, so every round is scored against
 the same facts whatever prompt drew it. Pip's reference picture (pip-reference.png) is shown to
 the judge next to each picture.
@@ -33,8 +33,9 @@ from pydantic import BaseModel, Field
 
 HERE = Path(__file__).resolve().parent
 COURSE = next(
-    (p for p in (HERE.parents[1], HERE.parents[1] / "production-ai-agents-for-media-generation",
-                 Path.cwd()) if (p / "03-batch-media-generation-at-scale").is_dir()),
+    (p for p in [*(c for base in HERE.parents
+                   for c in (base, base / "production-ai-agents-for-media-generation")), Path.cwd()]
+     if (p / "03-batch-media-generation-at-scale").is_dir()),
     Path.cwd(),
 )
 sys.path.insert(0, str(COURSE / "03-batch-media-generation-at-scale" / "code"))

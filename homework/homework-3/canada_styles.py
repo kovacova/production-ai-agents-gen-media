@@ -1,6 +1,6 @@
 """Pip in 7 Canadian styles, 2 orders each, with his pointy snout.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python my-homework/hw3/canada_styles.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/canada_styles.py
 
 One Spot Job, 14 pictures, about $0.30.
 """

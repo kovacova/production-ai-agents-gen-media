@@ -1,6 +1,6 @@
 """A second, focused eval pass that looks only at Pip: ears, arms, legs, size and which way he faces.
 
-    uv run python my-homework/hw3/pip_check.py runs/final-200
+    uv run python <path to this repo>/homework/homework-3/pip_check.py runs/final-200
 
 The general eval (eval_pip.py) answered "two ears" for every picture, even for one with three.
 Asking one narrow question at a time, and making the judge describe each ear before counting,

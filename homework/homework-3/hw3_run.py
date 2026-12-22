@@ -1,9 +1,9 @@
 """Homework 3: Factory Scale Challenge. Pip storybook illustrations for 200 orders.
 
-Runs from the root of the course repository, with this homework repo cloned at my-homework/:
+Runs from the root of the course repository, with this repo cloned inside it or next to it:
 
     export BUCKET=<your bucket>  AWS_PROFILE=<storage profile>  SPOT_RATE=<USD per H100 Spot hour>
-    uv run python my-homework/hw3/hw3_run.py
+    uv run python <path to this repo>/homework/homework-3/hw3_run.py
 
 What it does:
 1. Splits the 200 orders in orders.csv into 8 groups of 25.
@@ -32,10 +32,11 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-# The homework repo is cloned at <course>/my-homework, or next to the course repo.
+# This repo is cloned inside the course repo, or next to it.
 COURSE = next(
-    (p for p in (HERE.parents[1], HERE.parents[1] / "production-ai-agents-for-media-generation",
-                 Path.cwd()) if (p / "03-batch-media-generation-at-scale").is_dir()),
+    (p for p in [*(c for base in HERE.parents
+                   for c in (base, base / "production-ai-agents-for-media-generation")), Path.cwd()]
+     if (p / "03-batch-media-generation-at-scale").is_dir()),
     Path.cwd(),
 )
 CODE = COURSE / "03-batch-media-generation-at-scale" / "code"

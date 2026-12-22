@@ -1,6 +1,6 @@
 """The first try at card styles that fade into white paper, with a misty forest. christmas_styles.py replaced it.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python my-homework/hw3/vignette_styles.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/vignette_styles.py
 
 One Spot Job, 16 pictures, about $0.30.
 """

@@ -1,6 +1,6 @@
 """Does Pip get his pointy snout? 5 orders in two styles, plus 3 block-world styles on 2 orders.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python my-homework/hw3/nose_test.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/nose_test.py
 
 One Spot Job, 16 pictures, about $0.30, with the tighter Pip reference and the snout in the prompt.
 """

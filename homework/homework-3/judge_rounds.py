@@ -1,6 +1,6 @@
 """Run the homework judge on the style tests and save its verdicts next to the pictures.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python my-homework/hw3/judge_rounds.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/judge_rounds.py
 
 About one cent for 100 pictures. Verdicts are cached, so rerunning only pays for new pictures.
 """

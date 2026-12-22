@@ -1,6 +1,6 @@
 """Pip has no legs. Two ways to say it, in the four finalist styles, 3 orders each.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python my-homework/hw3/no_legs_test.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/no_legs_test.py
 
 One Spot Job, 24 pictures, about $0.30. Asking for "no arms and no legs" kept giving him legs,
 so both versions only describe what he does have.

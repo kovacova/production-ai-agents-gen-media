@@ -1,6 +1,6 @@
 """Two needle-felt photo styles, 4 orders each: Pip and the child as tiny wool figures.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python my-homework/hw3/felt_styles.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/felt_styles.py
 
 One Spot Job, 8 pictures, about $0.30.
 """

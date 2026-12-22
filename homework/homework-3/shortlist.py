@@ -1,6 +1,6 @@
 """Five finalist styles, made from my starred pictures, on 8 different children each.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python my-homework/hw3/shortlist.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/shortlist.py
 
 One Spot Job, 40 pictures, about $0.30 to $0.40.
 """

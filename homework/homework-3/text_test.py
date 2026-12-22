@@ -1,6 +1,6 @@
 """Can FLUX spell? Ask FLUX.2 klein to write a Christmas greeting inside four pictures.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python my-homework/hw3/text_test.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/text_test.py
 
 One Spot Job, about $0.28. Kept apart from the homework run and its judge counts.
 """

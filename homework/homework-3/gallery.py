@@ -1,6 +1,6 @@
 """Build runs/gallery.html: every test picture, with both judges' scores, filters and favorites.
 
-    uv run python my-homework/hw3/gallery.py
+    uv run python <path to this repo>/homework/homework-3/gallery.py
 
 Free and offline. Run it again after a new round.
 """

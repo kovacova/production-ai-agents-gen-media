@@ -1,6 +1,6 @@
 """The winner, misty snowy watercolor, with lanterns and candles in six color palettes on 6 children.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python my-homework/hw3/palettes.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/palettes.py
 
 One Spot Job, 36 pictures, about $0.35. It also tries a new way to describe older children,
 who looked too young in every earlier round.

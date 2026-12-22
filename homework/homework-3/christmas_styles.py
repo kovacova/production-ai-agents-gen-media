@@ -1,6 +1,6 @@
 """Pip in 4 Christmas forest card styles that fade into white paper, 4 orders each, with his pointy snout.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python my-homework/hw3/christmas_styles.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/christmas_styles.py
 
 One Spot Job, 24 pictures, with the double exposures from double_exposure.py, about $0.30.
 """

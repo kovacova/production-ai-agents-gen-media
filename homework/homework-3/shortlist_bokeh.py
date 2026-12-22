@@ -1,6 +1,6 @@
 """Three more finalists with soft fairy-light bokeh, on the same 8 children as shortlist.py.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python my-homework/hw3/shortlist_bokeh.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/shortlist_bokeh.py
 
 One Spot Job, 24 pictures, about $0.30.
 """

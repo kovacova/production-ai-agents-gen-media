@@ -1,14 +1,16 @@
 # Prompt notes: teaching Sana to draw Pip
 
+> This page now lives at [homework/homework-3/PROMPT-NOTES.md](../homework/homework-3/PROMPT-NOTES.md). This copy stays here because the homework submission links to it.
+
 Before paying for 200 pictures, I preview 5 tricky orders on one Spot Job (about $0.22) and look at them properly. This is what each round taught me.
 
 The 5 orders: an easel (age 1), filament (age 4), patterns (age 5), building blocks (age 17), and a microphone from a four-gift list (age 4).
 
 ## Round 1: marshmallow Pip
 
-**Judge: 0 of 5 passed.** Pictures: [`runs/marshmallow-pip/`](runs/marshmallow-pip/). Run name: `hw3-preview-1`.
+**Judge: 0 of 5 passed.** Pictures: [`runs/marshmallow-pip/`](../homework/homework-3/runs/marshmallow-pip/). Run name: `hw3-preview-1`.
 
-<img src="runs/marshmallow-pip/k31.png" width="200" alt="An easel and a round white ghost bunny in a forest, with no child"> <img src="runs/marshmallow-pip/k36.png" width="200" alt="A child with bunny ears next to a round white ghost bunny"> <img src="runs/marshmallow-pip/k40.png" width="200" alt="A child playing with building blocks next to a plain white bunny">
+<img src="../homework/homework-3/runs/marshmallow-pip/k31.png" width="200" alt="An easel and a round white ghost bunny in a forest, with no child"> <img src="../homework/homework-3/runs/marshmallow-pip/k36.png" width="200" alt="A child with bunny ears next to a round white ghost bunny"> <img src="../homework/homework-3/runs/marshmallow-pip/k40.png" width="200" alt="A child playing with building blocks next to a plain white bunny">
 
 The prompt, for k36:
 
@@ -40,9 +42,9 @@ The new prompt, for k36:
 
 ## Round 2: no more bunny-eared kids
 
-**Judge: 2 of 5 passed** (filament and microphone). Pictures: [`runs/hw3-preview-2/`](runs/hw3-preview-2/). Run name: `hw3-preview-2`.
+**Judge: 2 of 5 passed** (filament and microphone). Pictures: [`runs/hw3-preview-2/`](../homework/homework-3/runs/hw3-preview-2/). Run name: `hw3-preview-2`.
 
-<img src="runs/hw3-preview-2/k27.png" width="200" alt="A child in pajamas singing into a microphone while a white bunny spirit floats nearby"> <img src="runs/hw3-preview-2/k31.png" width="200" alt="A toddler in pajamas reaching for a small easel while a white bunny spirit floats nearby"> <img src="runs/hw3-preview-2/k36.png" width="200" alt="A child between a floating bunny head and a second small glowing bunny">
+<img src="../homework/homework-3/runs/hw3-preview-2/k27.png" width="200" alt="A child in pajamas singing into a microphone while a white bunny spirit floats nearby"> <img src="../homework/homework-3/runs/hw3-preview-2/k31.png" width="200" alt="A toddler in pajamas reaching for a small easel while a white bunny spirit floats nearby"> <img src="../homework/homework-3/runs/hw3-preview-2/k36.png" width="200" alt="A child between a floating bunny head and a second small glowing bunny">
 
 What got better:
 
@@ -63,13 +65,13 @@ I wanted to try much more detailed prompts and see which drawing style suits Pip
 
 **Judge: 12 of 24 passed.** The microphone passed in 10 of 12 styles, the building blocks in only 2 of 12.
 
-![Contact sheet: two pictures for each of the 12 styles, with the judge's verdict](runs/styles-1/contact-sheet.jpg)
+![Contact sheet: two pictures for each of the 12 styles, with the judge's verdict](../homework/homework-3/runs/styles-1/contact-sheet.jpg)
 
 The template keeps the characters short and puts the detail into the style, light and setting:
 
 > {style}. A small 4-year-old child with ordinary hair, wearing cozy pajamas, happily singing into their new microphone, with the microphone large and clearly visible. Beside the child floats Pip, a little white ghost with a wispy tail, two long bunny ears and big black eyes. {setting and light}. {style details}.
 
-The full style texts are in section 3b of [`hw3-pip.ipynb`](hw3-pip.ipynb).
+The full style texts are in section 3b of [`hw3-pip.ipynb`](../homework/homework-3/hw3-pip.ipynb).
 
 | Style | Passed | My look |
 |---|---|---|
@@ -95,11 +97,11 @@ What I learned:
 
 ## Round 4: FLUX.2 klein with the real Pip
 
-Sana only reads text, so it could never see what Pip really looks like. FLUX.2 klein 4B can take a picture as a reference, so I gave it [Pip himself](pip-reference.png), rendered from my Hollow site's own drawing. Same 5 tricky orders, cozy digital style. Run name: `hw3-flux-1`.
+Sana only reads text, so it could never see what Pip really looks like. FLUX.2 klein 4B can take a picture as a reference, so I gave it [Pip himself](../homework/homework-3/pip-reference.png), rendered from my Hollow site's own drawing. Same 5 tricky orders, cozy digital style. Run name: `hw3-flux-1`.
 
 **Homework judge: 5 of 5 passed. My stricter eval: 3 of 5.** The Job took 8.2 minutes and cost about $0.28. About 4.5 minutes of that was downloading and loading the model. After the first one, each picture took about half a second.
 
-<img src="runs/hw3-flux-1/k27.png" width="200" alt="A child in mint pajamas singing into a microphone, with Pip floating beside them"> <img src="runs/hw3-flux-1/k36.png" width="200" alt="A child playing with a long white thread, with Pip floating beside them"> <img src="runs/hw3-flux-1/k35.png" width="200" alt="A child looking at a sheet of patterns, with Pip floating beside them"> <img src="runs/hw3-flux-1/k40.png" width="200" alt="A child in yellow pajamas building with blocks, with Pip floating beside them"> <img src="runs/hw3-flux-1/k31.png" width="200" alt="A toddler at an easel with only a white tail visible behind them">
+<img src="../homework/homework-3/runs/hw3-flux-1/k27.png" width="200" alt="A child in mint pajamas singing into a microphone, with Pip floating beside them"> <img src="../homework/homework-3/runs/hw3-flux-1/k36.png" width="200" alt="A child playing with a long white thread, with Pip floating beside them"> <img src="../homework/homework-3/runs/hw3-flux-1/k35.png" width="200" alt="A child looking at a sheet of patterns, with Pip floating beside them"> <img src="../homework/homework-3/runs/hw3-flux-1/k40.png" width="200" alt="A child in yellow pajamas building with blocks, with Pip floating beside them"> <img src="../homework/homework-3/runs/hw3-flux-1/k31.png" width="200" alt="A toddler at an easel with only a white tail visible behind them">
 
 The prompt, for k27:
 
@@ -127,7 +129,7 @@ Same two orders in every style: k27 (age 4, microphone) and k40 (age 17, buildin
 
 **Homework judge: 25 of 32 passed. My stricter eval: 13 of 32.** Most of the misses are the 17-year-old looking too young and Pip having legs or a round face.
 
-<img src="runs/flux-styles-1/contact-sheet.jpg" width="700" alt="32 labeled pictures in 16 styles">
+<img src="../homework/homework-3/runs/flux-styles-1/contact-sheet.jpg" width="700" alt="32 labeled pictures in 16 styles">
 
 - **FLUX really changes its style.** Collage has torn paper edges and embroidery has stitches. Sana drew most styles nearly the same way.
 - **Paper collage is my favorite.** Stained glass and painterly anime scored best, with 2 of 2 each.
@@ -136,13 +138,13 @@ Same two orders in every style: k27 (age 4, microphone) and k40 (age 17, buildin
 
 ## Round 6: a pointy nose, in 47 styles
 
-Pip has a pointy little snout and the first FLUX rounds gave him a flat bunny face. Two changes fixed it: a tighter [reference picture](pip-reference.png) with his snout in profile, and these words in the prompt:
+Pip has a pointy little snout and the first FLUX rounds gave him a flat bunny face. Two changes fixed it: a tighter [reference picture](../homework/homework-3/pip-reference.png) with his snout in profile, and these words in the prompt:
 
 > Pip, his whole body clearly visible: a small white ghost bunny with no arms and no legs, long ears, and a small pointed snout ending in a tiny pink tip, seen in three-quarter side profile, exactly like the reference image.
 
 Then I tried it in every style I could think of: the 16 from round 5, block worlds, more crafts and prints, 10 Slavic folk styles and 7 Canadian ones. That is 100 pictures from 4 Jobs, for about $1.25.
 
-<img src="runs/pointy-pip-by-score.jpg" width="800" alt="100 labeled pictures sorted by eval score">
+<img src="../homework/homework-3/runs/pointy-pip-by-score.jpg" width="800" alt="100 labeled pictures sorted by eval score">
 
 **All 7 required checks: 32 of 100. Pointy snout, according to the judge: 42 of 100.** By my own eye the snout shows in most of them, including many the judge calls round.
 
@@ -159,7 +161,7 @@ I wanted a real card look: a magical Christmas forest that washes out into white
 
 > a magical Christmas forest at night, with snow-covered pines, warm twinkling fairy lights, glowing lanterns, gently falling snow and a starry sky
 
-<img src="runs/flux-xmas-1/contact-sheet.jpg" width="700" alt="24 labeled Christmas cards in 6 styles">
+<img src="../homework/homework-3/runs/flux-xmas-1/contact-sheet.jpg" width="700" alt="24 labeled Christmas cards in 6 styles">
 
 **Homework judge: 24 of 24 passed. My stricter eval: 13 of 24.** The misty version is in `runs/flux-vignette-1` and `runs/flux-double-1`.
 
@@ -167,30 +169,30 @@ I wanted a real card look: a magical Christmas forest that washes out into white
 - **Double exposure is beautiful but too edgy for a children's card.** Pip also often turns into only an outline, so I dropped it.
 - **Pip has legs again.** The prompt says "no arms and no legs", and naming them seems to make the model draw them. The next test only describes what he does have.
 
-Every picture from every round is in a [gallery page](runs/gallery.html). Download the repository and open it in a browser to filter and star them.
+Every picture from every round is in a [gallery page](../homework/homework-3/runs/gallery.html). Download the repository and open it in a browser to filter and star them.
 
 ## Round 8: needle felt, and no more legs
 
 **Needle felt.** Fuzzy wool figures with golden fairy lights behind them, like a photo of a tiny handmade scene. The homework judge passed 4 of 8, because some of the children look like real toddlers in felt pajamas. This style would be so good for a stop-motion animation. That is an idea for later.
 
-<img src="runs/flux-felt-1/contact-sheet.jpg" width="600" alt="8 needle-felt pictures">
+<img src="../homework/homework-3/runs/flux-felt-1/contact-sheet.jpg" width="600" alt="8 needle-felt pictures">
 
 **No legs on Pip.** Writing "no arms and no legs" kept giving him legs. Both new versions only describe what he does have:
 
 - **A, wispy tail:** "a soft body that tapers into one wispy scalloped ghost tail"
 - **B, bedsheet ghost:** "a little bedsheet ghost with a bunny head ... a smooth white sheet body with a wavy scalloped hem and empty air under it"
 
-<img src="runs/flux-nolegs-1/contact-sheet.jpg" width="800" alt="24 pictures comparing two ways to describe Pip">
+<img src="../homework/homework-3/runs/flux-nolegs-1/contact-sheet.jpg" width="800" alt="24 pictures comparing two ways to describe Pip">
 
 I can't find legs in any of the 24 pictures. The homework judge passed 22 of them. B looks the most like the real Pip, so it goes into the shortlist. It also said "hovering high above the snow", which sometimes sent him out of the scene, so the shortlist says "floating right beside the child at shoulder height".
 
-**What I starred.** I went through the gallery and starred 43 pictures: [what they have in common](runs/favourites-summary.md). The shortlist is built from that.
+**What I starred.** I went through the gallery and starred 43 pictures: [what they have in common](../homework/homework-3/runs/favourites-summary.md). The shortlist is built from that.
 
 ## Round 9: the shortlist
 
 Five finalists built from my stars, on the same 8 children, ages 1 to 17. Run name: `hw3-flux-shortlist-1`.
 
-<img src="runs/flux-shortlist-1/contact-sheet.jpg" width="900" alt="40 labeled pictures: five styles across eight children">
+<img src="../homework/homework-3/runs/flux-shortlist-1/contact-sheet.jpg" width="900" alt="40 labeled pictures: five styles across eight children">
 
 | Finalist | Homework judge | My strict eval |
 |---|---|---|
@@ -209,7 +211,7 @@ Five finalists built from my stars, on the same 8 children, ages 1 to 17. Run na
 
 I love bokeh, so three finalists got golden fairy lights glowing out of focus. Same 8 children. Run name: `hw3-flux-bokeh-1`.
 
-<img src="runs/flux-bokeh-1/contact-sheet.jpg" width="900" alt="24 labeled pictures: three bokeh styles across eight children">
+<img src="../homework/homework-3/runs/flux-bokeh-1/contact-sheet.jpg" width="900" alt="24 labeled pictures: three bokeh styles across eight children">
 
 | Finalist | Homework judge | My strict eval |
 |---|---|---|
@@ -225,7 +227,7 @@ I love bokeh, so three finalists got golden fairy lights glowing out of focus. S
 
 The misty snowy watercolor won. I also love lanterns and candles, so they went into the prompt, in six color palettes on 6 children. Run name: `hw3-flux-palette-1`.
 
-<img src="runs/flux-palette-1/contact-sheet.jpg" width="800" alt="36 labeled watercolor cards: six palettes across six children">
+<img src="../homework/homework-3/runs/flux-palette-1/contact-sheet.jpg" width="800" alt="36 labeled watercolor cards: six palettes across six children">
 
 | Palette | Homework judge |
 |---|---|
@@ -244,7 +246,7 @@ The misty snowy watercolor won. I also love lanterns and candles, so they went i
 
 Misty snowy watercolor with lanterns, candles and bokeh, the ghost Pip, and the new wording for teenagers. Each order got one of the six palettes. Frosty blue, my favorite, got a double share and a lighter, airier version. Run name: `hw3-pip`.
 
-<img src="runs/final-200/contact-sheet.jpg" width="900" alt="All 200 final cards, grouped by palette">
+<img src="../homework/homework-3/runs/final-200/contact-sheet.jpg" width="900" alt="All 200 final cards, grouped by palette">
 
 | Palette | Pictures | Homework judge | My strict eval (v6) |
 |---|---|---|---|
@@ -265,17 +267,17 @@ Misty snowy watercolor with lanterns, candles and bokeh, the ghost Pip, and the 
 
 | | |
 |---|---|
-| <img src="runs/marshmallow-pip/k27.png" width="180" alt="A round, marshmallow-like Pip"> | **Round 1 Pip.** Round and blob-like instead of slim, with short ears. |
-| <img src="runs/flux-slavic-1/l09-k27-matryoshka.png" width="180" alt="A child whose lower body is drawn as a painted wooden doll"> | **Style bled into the child.** A matryoshka doll style turned the child's lower body into a painted doll. This led to the `child_is_human` check. |
-| <img src="runs/styles-1/s02-k40-midcentury-gouache.png" width="180" alt="A child on top of a block tower with legs drawn in a different spot"> | **Disconnected limbs.** The child sits on the tower, but the legs are drawn somewhere else. |
-| <img src="runs/hw3-flux-1/k31.png" width="180" alt="A toddler at an easel with a white tail visible behind them"> | **Missing Pip.** Only Pip's tail is visible, and it reads as part of the child. Both judges passed it. |
-| <img src="runs/text-test/t03-k27.png" width="180" alt="Glowing letters reading Merry Christmass"> | **Spelling.** "Merry Christmas" came out as "Merry Christmass". |
-| <img src="runs/flux-palette-1/p1x-k74-classic-teal.png" width="180" alt="A child in star pajamas holding a tall golden pole"> | **Wrong gift object.** A fairy wand was drawn as a tall pole with a pointed tip. |
-| <img src="runs/final-200/k06-christmas-red-green.png" width="180" alt="A toddler hugging a plush with a teddy bear face, one antler and one bear ear"> | **Mixed-up plush.** A plush reindeer came out as a teddy bear with one antler and one bear ear. Pip has small arms. |
-| <img src="runs/final-200/k07-frosty-blue.png" width="180" alt="Pip with three ears beside a child and a soccer ball with a jumbled pattern"> | **Three ears, malformed ball.** Pip has a third ear sticking out sideways, and the soccer ball's pattern doesn't fit together. |
-| <img src="runs/final-200/k12-frosty-blue.png" width="180" alt="A girl with a camera beside a Pip almost her height"> | **Pip too large.** Pip is almost as tall as the child, faces front with both eyes, and has a third ear and a small arm. |
-| <img src="runs/final-200/k109-blush-lavender.png" width="180" alt="A child pushing a wheeled machine, next to a three-eared Pip"> | **Unnatural skin tone.** The child's skin came out grey-olive green. This is a real rendering bug and a fairness problem: the order asked for a natural skin tone, and neither judge flagged it. The gift (sports equipment) became an unclear wheeled machine, and Pip has three ears. |
-| <img src="runs/final-200/k114-frosty-blue.png" width="180" alt="A girl with headphones whose body is cut off at the waist by the snow"> | **Cropped body.** The child's body ends at the waist. Both judges passed it. |
+| <img src="../homework/homework-3/runs/marshmallow-pip/k27.png" width="180" alt="A round, marshmallow-like Pip"> | **Round 1 Pip.** Round and blob-like instead of slim, with short ears. |
+| <img src="../homework/homework-3/runs/flux-slavic-1/l09-k27-matryoshka.png" width="180" alt="A child whose lower body is drawn as a painted wooden doll"> | **Style bled into the child.** A matryoshka doll style turned the child's lower body into a painted doll. This led to the `child_is_human` check. |
+| <img src="../homework/homework-3/runs/styles-1/s02-k40-midcentury-gouache.png" width="180" alt="A child on top of a block tower with legs drawn in a different spot"> | **Disconnected limbs.** The child sits on the tower, but the legs are drawn somewhere else. |
+| <img src="../homework/homework-3/runs/hw3-flux-1/k31.png" width="180" alt="A toddler at an easel with a white tail visible behind them"> | **Missing Pip.** Only Pip's tail is visible, and it reads as part of the child. Both judges passed it. |
+| <img src="../homework/homework-3/runs/text-test/t03-k27.png" width="180" alt="Glowing letters reading Merry Christmass"> | **Spelling.** "Merry Christmas" came out as "Merry Christmass". |
+| <img src="../homework/homework-3/runs/flux-palette-1/p1x-k74-classic-teal.png" width="180" alt="A child in star pajamas holding a tall golden pole"> | **Wrong gift object.** A fairy wand was drawn as a tall pole with a pointed tip. |
+| <img src="../homework/homework-3/runs/final-200/k06-christmas-red-green.png" width="180" alt="A toddler hugging a plush with a teddy bear face, one antler and one bear ear"> | **Mixed-up plush.** A plush reindeer came out as a teddy bear with one antler and one bear ear. Pip has small arms. |
+| <img src="../homework/homework-3/runs/final-200/k07-frosty-blue.png" width="180" alt="Pip with three ears beside a child and a soccer ball with a jumbled pattern"> | **Three ears, malformed ball.** Pip has a third ear sticking out sideways, and the soccer ball's pattern doesn't fit together. |
+| <img src="../homework/homework-3/runs/final-200/k12-frosty-blue.png" width="180" alt="A girl with a camera beside a Pip almost her height"> | **Pip too large.** Pip is almost as tall as the child, faces front with both eyes, and has a third ear and a small arm. |
+| <img src="../homework/homework-3/runs/final-200/k109-blush-lavender.png" width="180" alt="A child pushing a wheeled machine, next to a three-eared Pip"> | **Unnatural skin tone.** The child's skin came out grey-olive green. This is a real rendering bug and a fairness problem: the order asked for a natural skin tone, and neither judge flagged it. The gift (sports equipment) became an unclear wheeled machine, and Pip has three ears. |
+| <img src="../homework/homework-3/runs/final-200/k114-frosty-blue.png" width="180" alt="A girl with headphones whose body is cut off at the waist by the snow"> | **Cropped body.** The child's body ends at the waist. Both judges passed it. |
 
 **Lessons from the final run:**
 - **Name the exact toy and its parts.** "A plush reindeer with two antlers and a red nose" leaves less room than "plush reindeer", which drifted into a teddy bear.
@@ -298,13 +300,13 @@ Just for fun, separate from the homework results. Run name: `hw3-text-1`.
 | Merry Christmas | Merry Christmass | No |
 | Happy Holidays from Pip | Happy Holidaes from Pip | No |
 
-<img src="runs/text-test/t01-k27.png" width="200" alt="Banner reading Merry Christmas, Kate!"> <img src="runs/text-test/t02-k40.png" width="200" alt="Banner reading Merry Christmas, Peter!"> <img src="runs/text-test/t03-k27.png" width="200" alt="Glowing letters misspelled as Merry Christmass"> <img src="runs/text-test/t04-k40.png" width="200" alt="Sign misspelled as Happy Holidaes from Pip"> <img src="runs/text-test/overlay-k27.png" width="200" alt="Card with the greeting added in a real font">
+<img src="../homework/homework-3/runs/text-test/t01-k27.png" width="200" alt="Banner reading Merry Christmas, Kate!"> <img src="../homework/homework-3/runs/text-test/t02-k40.png" width="200" alt="Banner reading Merry Christmas, Peter!"> <img src="../homework/homework-3/runs/text-test/t03-k27.png" width="200" alt="Glowing letters misspelled as Merry Christmass"> <img src="../homework/homework-3/runs/text-test/t04-k40.png" width="200" alt="Sign misspelled as Happy Holidaes from Pip"> <img src="../homework/homework-3/runs/text-test/overlay-k27.png" width="200" alt="Card with the greeting added in a real font">
 
 Two of four is much better than I expected, and still not good enough for 200 cards. The last picture has its greeting added in code with a real font, which is right every time.
 
 ## The eval suite
 
-The homework judge gives one yes or no, which hides what went wrong. [`eval_pip.py`](eval_pip.py) scores each failure separately. The full table is in [`runs/eval/report.md`](runs/eval/report.md).
+The homework judge gives one yes or no, which hides what went wrong. [`eval_pip.py`](../homework/homework-3/eval_pip.py) scores each failure separately. The full table is in [`runs/eval/report.md`](../homework/homework-3/runs/eval/report.md).
 
 | Round | Pictures that met all 9 required checks |
 |---|---|
