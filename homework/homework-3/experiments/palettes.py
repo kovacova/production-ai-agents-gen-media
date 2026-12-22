@@ -1,10 +1,15 @@
 """The winner, misty snowy watercolor, with lanterns and candles in six color palettes on 6 children.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/palettes.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/experiments/palettes.py
 
 One Spot Job, 36 pictures, about $0.35. It also tries a new way to describe older children,
 who looked too young in every earlier round.
 """
+
+import sys  # noqa: E402
+from pathlib import Path  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipeline"))  # hw3_run
 
 import csv
 
@@ -48,13 +53,13 @@ def prompt(style: str, order: dict) -> str:
 
 
 if __name__ == "__main__":
-    with (hw3_run.HERE / "orders.csv").open(newline="", encoding="utf-8") as f:
+    with (hw3_run.DATA / "orders.csv").open(newline="", encoding="utf-8") as f:
         orders = {o["id"]: o for o in csv.DictReader(f)}
     nose_test.STYLES = STYLES
     rows = [{**orders[k], "id": f"{s}-{k}", "wish": "Style test", "greeting": "Style test",
              "prompt": prompt(s, orders[k])} for s in STYLES for k in ORDERS]
     assert len({r["prompt"] for r in rows}) == 36
-    size = sum(len(",".join(r.values())) + 8 for r in rows) + (hw3_run.HERE / "flux_worker.py").stat().st_size
+    size = sum(len(",".join(r.values())) + 8 for r in rows) + (hw3_run.HERE / "pipeline" / "flux_worker.py").stat().st_size
     assert size * 4 // 3 < 64_000, size * 4 // 3  # injected files share 64 KB per Job
     print(rows[0]["prompt"], rows[3]["prompt"], rows[5]["prompt"], sep="\n\n")
     batch = SpotBatch(hw3_run.BUCKET, run_id="hw3-flux-palette-1")

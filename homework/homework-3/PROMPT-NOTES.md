@@ -95,7 +95,7 @@ What I learned:
 
 ## Round 4: FLUX.2 klein with the real Pip
 
-Sana only reads text, so it could never see what Pip really looks like. FLUX.2 klein 4B can take a picture as a reference, so I gave it [Pip himself](pip-reference.png), rendered from my Hollow site's own drawing. Same 5 tricky orders, cozy digital style. Run name: `hw3-flux-1`.
+Sana only reads text, so it could never see what Pip really looks like. FLUX.2 klein 4B can take a picture as a reference, so I gave it [Pip himself](data/pip-reference.png), rendered from my Hollow site's own drawing. Same 5 tricky orders, cozy digital style. Run name: `hw3-flux-1`.
 
 **Homework judge: 5 of 5 passed. My stricter eval: 3 of 5.** The Job took 8.2 minutes and cost about $0.28. About 4.5 minutes of that was downloading and loading the model. After the first one, each picture took about half a second.
 
@@ -136,7 +136,7 @@ Same two orders in every style: k27 (age 4, microphone) and k40 (age 17, buildin
 
 ## Round 6: a pointy nose, in 47 styles
 
-Pip has a pointy little snout and the first FLUX rounds gave him a flat bunny face. Two changes fixed it: a tighter [reference picture](pip-reference.png) with his snout in profile, and these words in the prompt:
+Pip has a pointy little snout and the first FLUX rounds gave him a flat bunny face. Two changes fixed it: a tighter [reference picture](data/pip-reference.png) with his snout in profile, and these words in the prompt:
 
 > Pip, his whole body clearly visible: a small white ghost bunny with no arms and no legs, long ears, and a small pointed snout ending in a tiny pink tip, seen in three-quarter side profile, exactly like the reference image.
 
@@ -304,7 +304,7 @@ Two of four is much better than I expected, and still not good enough for 200 ca
 
 ## The eval suite
 
-The homework judge gives one yes or no, which hides what went wrong. [`eval_pip.py`](eval_pip.py) scores each failure separately. The full table is in [`runs/eval/report.md`](runs/eval/report.md).
+The homework judge gives one yes or no, which hides what went wrong. [`eval_pip.py`](evals/eval_pip.py) scores each failure separately. The full table is in [`runs/eval/report.md`](runs/eval/report.md).
 
 | Round | Pictures that met all 9 required checks |
 |---|---|

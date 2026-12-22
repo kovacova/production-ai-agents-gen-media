@@ -3,10 +3,10 @@
 Runs from the root of the course repository, with this repo cloned inside it or next to it:
 
     export BUCKET=<your bucket>  AWS_PROFILE=<storage profile>  SPOT_RATE=<USD per H100 Spot hour>
-    uv run python <path to this repo>/homework/homework-3/hw3_run.py
+    uv run python <path to this repo>/homework/homework-3/pipeline/hw3_run.py
 
 What it does:
-1. Splits the 200 orders in orders.csv into 8 groups of 25.
+1. Splits the 200 orders in data/orders.csv into 8 groups of 25.
 2. Runs the groups on Spot H100 Jobs (`--preemptible --follows-spot-price`, 1 h timeout),
    at most PARALLEL at a time. Group g01 uses lesson 3.2's pausing worker. After 5 pictures
    reach the bucket, the script cancels that Job, saves the IDs and SHA-256 fingerprints of the
@@ -31,7 +31,8 @@ import time
 from datetime import UTC, datetime
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]  # the homework-3 folder
+DATA = HERE / "data"
 # This repo is cloned inside the course repo, or next to it.
 COURSE = next(
     (p for p in [*(c for base in HERE.parents
@@ -92,7 +93,7 @@ JUDGE_PRICE = LLMPrice(input_per_m=0.10, output_per_m=0.30)  # Gemma 3 27B list 
 BUDGET_USD = float(os.getenv("BUDGET_USD", "8.00"))
 # "flux": FLUX.2 klein 4B with Pip's reference picture (flux_worker.py). "sana": the course worker.
 WORKER = os.getenv("WORKER", "flux")
-PIP_REFERENCE = Path(os.getenv("PIP_REFERENCE", str(HERE / "pip-reference.png")))
+PIP_REFERENCE = Path(os.getenv("PIP_REFERENCE", str(DATA / "pip-reference.png")))
 DEADLINE_MIN = float(os.getenv("DEADLINE_MIN", "150"))
 MIN_PASS_RATE = float(os.getenv("MIN_PASS_RATE", "0.30"))
 MIN_REVIEWS_FOR_PASS_CHECK = 25
@@ -113,7 +114,7 @@ def now() -> datetime:
 
 
 def read_orders() -> list[dict[str, str]]:
-    with (HERE / "orders.csv").open(newline="", encoding="utf-8") as stream:
+    with (DATA / "orders.csv").open(newline="", encoding="utf-8") as stream:
         return list(csv.DictReader(stream))
 
 
@@ -145,7 +146,7 @@ def submit_worker(batch: SpotBatch, label: str, rows: list[dict[str, str]],
         f"/app/flux_worker.py /inputs/kids.csv /data/{batch.prefix}/{label} {len(rows)} "
         f"{pause_after} /data/{reference_key} {batch.region} {PLATFORM} {PRESET}"
     )
-    files = ((HERE / "flux_worker.py", "/app/flux_worker.py"),)
+    files = ((HERE / "pipeline" / "flux_worker.py", "/app/flux_worker.py"),)
     return batch.submit(label, rows, worker_command=command, extra_files=files)
 
 

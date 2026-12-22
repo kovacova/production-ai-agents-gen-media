@@ -1,9 +1,14 @@
 """Pip in 7 Canadian styles, 2 orders each, with his pointy snout.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/canada_styles.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/experiments/canada_styles.py
 
 One Spot Job, 14 pictures, about $0.30.
 """
+
+import sys  # noqa: E402
+from pathlib import Path  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipeline"))  # hw3_run
 
 import csv
 
@@ -29,7 +34,7 @@ STYLES = {  # prefix: (name, lead, details)
 }
 
 if __name__ == "__main__":
-    with (hw3_run.HERE / "orders.csv").open(newline="", encoding="utf-8") as f:
+    with (hw3_run.DATA / "orders.csv").open(newline="", encoding="utf-8") as f:
         orders = {o["id"]: o for o in csv.DictReader(f)}
     nose_test.STYLES = STYLES  # same prompt, different styles
     rows = [{**orders[k], "id": f"{s}-{k}", "prompt": nose_test.prompt(s, orders[k])}

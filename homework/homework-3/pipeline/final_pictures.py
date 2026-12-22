@@ -1,6 +1,6 @@
 """Save every final picture from the bucket to runs/final-200/, with a contact sheet by palette.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/final_pictures.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/pipeline/final_pictures.py
 
 Free: it only downloads. Each file is checked against the SHA-256 the runner recorded in the bucket.
 """

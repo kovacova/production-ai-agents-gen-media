@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Image model | FLUX.2 klein 4B (Apache 2.0), with Pip's reference picture, 512×512, 4 steps |
-| Worker | The course's Module 1 worker, with only the drawing step swapped for FLUX ([flux_worker.py](flux_worker.py)) |
+| Worker | The course's Module 1 worker, with only the drawing step swapped for FLUX ([flux_worker.py](pipeline/flux_worker.py)) |
 | Run | 9 Nebius Serverless AI Jobs: 8 groups of 25, plus the replacement for the interrupted group |
 | GPU | H100, Spot (`--preemptible --follows-spot-price`), `eu-north1`, $2.15/h (Nebius price list at launch) |
 | Limits, set before launch | Budget $6, deadline 150 min, minimum judge pass rate 30% after 25 reviews |
@@ -43,13 +43,26 @@ The Token Factory row counts 336 class-judge reviews across all rounds, 785 stri
 
 **Cost per Job:** each Job took about 8.5 minutes for 25 pictures, startup included (about $0.30). The interrupted Job cost $0.35, because it waited a minute to be cancelled.
 
-**My own stricter eval** ([eval_pip.py](eval_pip.py), rubric v6) passes 102 of 200. Pip looks like Pip in 98% of the pictures, and none of them have legs or arms. Most of the fails are older children who look too young: 54 of the 73 teenagers. 12 pictures show the wrong gift, mostly for vague gift names.
+**My own stricter eval** ([eval_pip.py](evals/eval_pip.py), rubric v6) passes 102 of 200. Pip looks like Pip in 98% of the pictures, and none of them have legs or arms. Most of the fails are older children who look too young: 54 of the 73 teenagers. 12 pictures show the wrong gift, mostly for vague gift names.
 
-- Notebook: [hw3-pip.ipynb](hw3-pip.ipynb). The run itself: [hw3_run.py](hw3_run.py)
+- Notebook: [hw3-pip.ipynb](hw3-pip.ipynb). The run itself: [hw3_run.py](pipeline/hw3_run.py)
 - Results: [summary.json](runs/hw3-pip/summary.json) and [details.json](runs/hw3-pip/details.json)
 - All 200 pictures: [runs/final-200/](runs/final-200/)
 - Every test picture, with both judges' scores and my stars: [gallery](runs/gallery.html) (download it and open it in a browser)
 - Error analysis of the final 200, by failure type, palette and age, plus where the two judges disagree and the top 5 fixes: [ERROR-ANALYSIS.md](ERROR-ANALYSIS.md)
 - How the prompt and style developed over 11 rounds, with the failures each round found: [PROMPT-NOTES.md](PROMPT-NOTES.md)
+
+## Folder layout
+
+```
+hw3-pip.ipynb       the notebook: orders, previews, the full run and the results
+PROMPT-NOTES.md     how the prompt and style developed, round by round
+ERROR-ANALYSIS.md   what went wrong in the final 200, and the fixes
+pipeline/           the run itself: hw3_run.py (runner), flux_worker.py, final_pictures.py, gallery.py
+evals/              eval_pip.py (strict eval), pip_check.py (Pip-only pass), judge_rounds.py
+experiments/        the one-off style and prompt tests behind each preview round
+data/               orders.csv, the course's kids-200-original.csv, Pip's reference picture
+runs/               every picture, contact sheet, review and summary
+```
 
 [Back to the repo overview](../../README.md)

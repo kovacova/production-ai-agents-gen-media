@@ -1,5 +1,10 @@
 """Prompts for two double-exposure styles. christmas_styles.py draws them."""
 
+import sys  # noqa: E402
+from pathlib import Path  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipeline"))  # hw3_run
+
 import nose_test
 
 STYLES = {"d01": ("double-exposure-child", "", ""), "d02": ("double-exposure-pip", "", "")}

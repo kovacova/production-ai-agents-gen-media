@@ -7,7 +7,7 @@ The final run: 200 misty watercolor cards, one per order. This looks at what wen
 | Judge | Passed |
 |---|---|
 | **Class judge** (`review_picture`, Gemma 3 27B, with the homework brief) | **170 of 200** (85%) |
-| **My strict eval** ([eval_pip.py](eval_pip.py), rubric `pip-eval-v6`, 11 required checks) | **102 of 200** (51%) |
+| **My strict eval** ([eval_pip.py](evals/eval_pip.py), rubric `pip-eval-v6`, 11 required checks) | **102 of 200** (51%) |
 
 98 pictures fail the strict eval. 87 of them fail exactly one check, and for 84 of those it is the age check alone. Leave out age, and the strict eval passes 186 of 200.
 
@@ -37,7 +37,7 @@ Ears should be checked harshly, and right now **no judge I have can count Pip's 
 
 - **The strict eval (v6)** said "exactly two ears" for all 200, including k07 and k12, which have three.
 - **The class judge** has no ear check, and it passed k07 and k12.
-- **A focused pass** ([pip_check.py](pip_check.py)) looks only at Pip and makes the judge describe each ear before counting. It swung the other way and said **199 of 200 have three ears**. Its descriptions show why: it invents "a smaller, partially hidden ear behind the head" on almost every Pip. Telling a 27B judge to be harsh about ears made it imagine ears.
+- **A focused pass** ([pip_check.py](evals/pip_check.py)) looks only at Pip and makes the judge describe each ear before counting. It swung the other way and said **199 of 200 have three ears**. Its descriptions show why: it invents "a smaller, partially hidden ear behind the head" on almost every Pip. Telling a 27B judge to be harsh about ears made it imagine ears.
 
 So the number of three-eared Pips in the final 200 is unknown. Manual review found 2 here (k07 and k12), and 3 more after submission (see the last section). The focused pass also lists Pips that may have arms, legs or the wrong size. Treat those lists as **places to look, not counts**, because they disagree with each other and with the pictures I checked:
 - **Arms or flaps (17):** k06, k110, k13, k144, k147, k148, k151, k152, k175, k181, k189, k24, k37, k42, k48, k53, k81. This one is right about k06.

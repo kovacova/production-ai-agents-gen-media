@@ -5,11 +5,11 @@ went wrong: marshmallow Pip, bunny ears on the kids, teens drawn as toddlers, tw
 signatures, and broken anatomy. This suite scores each failure separately, so preview rounds, styles and models
 can be compared criterion by criterion.
 
-    uv run python <path to this repo>/homework/homework-3/eval_pip.py runs/marshmallow-pip runs/hw3-preview-2 runs/styles-1 runs/hw3-flux-1
+    uv run python <path to this repo>/homework/homework-3/evals/eval_pip.py runs/marshmallow-pip runs/hw3-preview-2 runs/styles-1 runs/hw3-flux-1
 
 Folders are relative to homework/homework-3/. Each PNG's name must contain its order ID (k27.png, s05-k27.png).
-The order's age and hero gift come from kids-200-original.csv, so every round is scored against
-the same facts whatever prompt drew it. Pip's reference picture (pip-reference.png) is shown to
+The order's age and hero gift come from data/kids-200-original.csv, so every round is scored against
+the same facts whatever prompt drew it. Pip's reference picture (data/pip-reference.png) is shown to
 the judge next to each picture.
 
 Writes runs/eval/results.jsonl (cached by picture and rubric, so reruns are free) and
@@ -31,7 +31,7 @@ from pathlib import Path
 
 from pydantic import BaseModel, Field
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]  # the homework-3 folder
 COURSE = next(
     (p for p in [*(c for base in HERE.parents
                    for c in (base, base / "production-ai-agents-for-media-generation")), Path.cwd()]
@@ -46,7 +46,7 @@ import module2  # noqa: E402  (reads NEBIUS_API_KEY from Module 2's .env)
 
 RUBRIC_VERSION = "pip-eval-v6"
 OUT = HERE / "runs" / "eval"
-REFERENCE = Path(os.getenv("PIP_REFERENCE", str(HERE / "pip-reference.png")))
+REFERENCE = Path(os.getenv("PIP_REFERENCE", str(HERE / "data" / "pip-reference.png")))
 CONCURRENCY = 4
 PRICE = module2.LLMPrice(input_per_m=0.10, output_per_m=0.30)
 
@@ -145,7 +145,7 @@ def judge() -> Agent:
 
 
 def orders() -> dict[str, dict]:
-    with (HERE / "kids-200-original.csv").open(newline="", encoding="utf-8") as f:
+    with (HERE / "data" / "kids-200-original.csv").open(newline="", encoding="utf-8") as f:
         rows = {r["id"].strip(): r for r in csv.DictReader(f)}
     for row in rows.values():
         gift = row["wishlist"].split(",")[0].strip().lower()

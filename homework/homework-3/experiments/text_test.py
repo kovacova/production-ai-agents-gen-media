@@ -1,9 +1,14 @@
 """Can FLUX spell? Ask FLUX.2 klein to write a Christmas greeting inside four pictures.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/text_test.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/experiments/text_test.py
 
 One Spot Job, about $0.28. Kept apart from the homework run and its judge counts.
 """
+
+import sys  # noqa: E402
+from pathlib import Path  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipeline"))  # hw3_run
 
 import csv
 
@@ -30,7 +35,7 @@ TESTS = [  # id, order, style, where the text goes, exact text
 ]
 
 if __name__ == "__main__":
-    with (hw3_run.HERE / "orders.csv").open(newline="", encoding="utf-8") as f:
+    with (hw3_run.DATA / "orders.csv").open(newline="", encoding="utf-8") as f:
         orders = {o["id"]: o for o in csv.DictReader(f)}
     rows = []
     for test, order_id, (lead, style), where, text in TESTS:

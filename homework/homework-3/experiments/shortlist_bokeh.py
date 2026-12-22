@@ -1,9 +1,14 @@
 """Three more finalists with soft fairy-light bokeh, on the same 8 children as shortlist.py.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/shortlist_bokeh.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/experiments/shortlist_bokeh.py
 
 One Spot Job, 24 pictures, about $0.30.
 """
+
+import sys  # noqa: E402
+from pathlib import Path  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipeline"))  # hw3_run
 
 import csv
 
@@ -27,7 +32,7 @@ STYLES = {  # prefix: (name, lead, setting and details)
 }
 
 if __name__ == "__main__":
-    with (hw3_run.HERE / "orders.csv").open(newline="", encoding="utf-8") as f:
+    with (hw3_run.DATA / "orders.csv").open(newline="", encoding="utf-8") as f:
         orders = {o["id"]: o for o in csv.DictReader(f)}
     nose_test.STYLES = STYLES
     rows = [{**orders[k], "id": f"{s}-{k}", "prompt": shortlist.prompt(s, orders[k])}

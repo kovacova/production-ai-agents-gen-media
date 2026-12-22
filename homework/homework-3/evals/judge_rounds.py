@@ -1,9 +1,14 @@
 """Run the homework judge on the style tests and save its verdicts next to the pictures.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/judge_rounds.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/evals/judge_rounds.py
 
 About one cent for 100 pictures. Verdicts are cached, so rerunning only pays for new pictures.
 """
+
+import sys  # noqa: E402
+from pathlib import Path  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipeline"))  # hw3_run
 
 import asyncio
 import csv
@@ -34,7 +39,7 @@ ROUNDS = {  # folder in runs/: (run ID, Job label)
 
 
 async def main() -> None:
-    with (hw3_run.HERE / "orders.csv").open(newline="", encoding="utf-8") as f:
+    with (hw3_run.DATA / "orders.csv").open(newline="", encoding="utf-8") as f:
         orders = {o["id"]: o for o in csv.DictReader(f)}
     judge, slots = live_judge(), asyncio.Semaphore(8)
     for folder, (run_id, label) in ROUNDS.items():

@@ -1,9 +1,14 @@
 """Pip with his pointy snout in 25 more styles, 2 orders each. nose_test.py covers the other five.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/all_styles.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/experiments/all_styles.py
 
 One Spot Job, 50 pictures, about $0.30 to $0.40.
 """
+
+import sys  # noqa: E402
+from pathlib import Path  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipeline"))  # hw3_run
 
 import csv
 
@@ -101,14 +106,14 @@ STYLES = {'s01': ('watercolor-ink',
          'A cozy forest clearing at twilight. Limited palette, crisp pixels')}
 
 if __name__ == "__main__":
-    with (hw3_run.HERE / "orders.csv").open(newline="", encoding="utf-8") as f:
+    with (hw3_run.DATA / "orders.csv").open(newline="", encoding="utf-8") as f:
         orders = {o["id"]: o for o in csv.DictReader(f)}
     nose_test.STYLES = STYLES  # same prompt, different styles
     # Short wish and greeting: these are style tests, and a Job's injected files share a 64 KB limit.
     rows = [{**orders[k], "id": f"{s}-{k}", "wish": "Style test", "greeting": "Style test",
              "prompt": nose_test.prompt(s, orders[k])} for s in STYLES for k in ("k27", "k40")]
     assert len({r["prompt"] for r in rows}) == 50
-    size = sum(len(",".join(r.values())) + 6 for r in rows) + (hw3_run.HERE / "flux_worker.py").stat().st_size
+    size = sum(len(",".join(r.values())) + 6 for r in rows) + (hw3_run.HERE / "pipeline" / "flux_worker.py").stat().st_size
     print("pictures:", len(rows), "injected, encoded:", size * 4 // 3, "bytes")
     assert size * 4 // 3 < 63_000
     batch = SpotBatch(hw3_run.BUCKET, run_id="hw3-flux-all-1")

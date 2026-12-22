@@ -1,9 +1,14 @@
 """Does Pip get his pointy snout? 5 orders in two styles, plus 3 block-world styles on 2 orders.
 
-    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/nose_test.py
+    BUCKET=<your bucket> AWS_PROFILE=<storage profile> uv run python <path to this repo>/homework/homework-3/experiments/nose_test.py
 
 One Spot Job, 16 pictures, about $0.30, with the tighter Pip reference and the snout in the prompt.
 """
+
+import sys  # noqa: E402
+from pathlib import Path  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipeline"))  # hw3_run
 
 import csv
 import hashlib
@@ -51,7 +56,7 @@ def prompt(style: str, order: dict) -> str:
 
 
 if __name__ == "__main__":
-    with (hw3_run.HERE / "orders.csv").open(newline="", encoding="utf-8") as f:
+    with (hw3_run.DATA / "orders.csv").open(newline="", encoding="utf-8") as f:
         orders = {o["id"]: o for o in csv.DictReader(f)}
     rows = [{**orders[k], "id": f"{s}-{k}", "prompt": prompt(s, orders[k])} for s, k in TESTS]
     assert len({r["prompt"] for r in rows}) == 16

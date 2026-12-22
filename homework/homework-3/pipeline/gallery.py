@@ -1,6 +1,6 @@
 """Build runs/gallery.html: every test picture, with both judges' scores, filters and favorites.
 
-    uv run python <path to this repo>/homework/homework-3/gallery.py
+    uv run python <path to this repo>/homework/homework-3/pipeline/gallery.py
 
 Free and offline. Run it again after a new round.
 """
@@ -10,7 +10,7 @@ import hashlib
 import json
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]  # the homework-3 folder
 RUNS = HERE / "runs"
 ROUNDS = [  # folder, title, family of the whole round ("" means look it up per style)
     ("final-200", "Final 200: one card per order", "Final 200"),
@@ -53,7 +53,7 @@ def family(style: str) -> str:
 
 
 def tiles() -> list[dict]:
-    with (HERE / "orders.csv").open(newline="", encoding="utf-8") as f:
+    with (HERE / "data" / "orders.csv").open(newline="", encoding="utf-8") as f:
         orders = {o["id"]: o for o in csv.DictReader(f)}
     scores = {}
     for line in (RUNS / "eval" / "results.jsonl").read_text().splitlines():
